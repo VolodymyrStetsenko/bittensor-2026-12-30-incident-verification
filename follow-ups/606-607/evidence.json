@@ -1,0 +1,122 @@
+{
+  "rpc_started": "2026-12-30T19:25:23+00:00",
+  "rpc_ended": "2026-12-30T19:27:19+00:00",
+  "primary": {
+    "endpoint": "https://archive.chain.opentensor.ai",
+    "genesis": "0x2f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03",
+    "finalized_height": 9836722,
+    "finalized_hash": "0x3ab2a94882da145333245a02d0d9a0248d5ca29d9f00f8a5dd3a5b6bb386cbb3"
+  },
+  "crosscheck": {
+    "endpoint": "https://rpc.blockmachine.io",
+    "genesis": "0x2f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03",
+    "finalized_height": 9836729,
+    "finalized_hash": "0x898112109afb95c33129ab6039d82edf6355f91177fd33b811811bcdfde21c21",
+    "rows": [
+      [
+        9833943,
+        "0xedcf77820c8291136729b945be397088f0a70ce5f64501a39514fa6a9777fe49",
+        "0xad82262923b151229137887e31fc214273bd4a71ebacc082628e99214aa4ff37",
+        1798611768000,
+        604,
+        "0xd64f4d424435dc3fe6938f9ffaea60394fc3f2aff4640241715c7f7e143dbcaf"
+      ],
+      [
+        9834081,
+        "0xd55ea060d3f4fa21294ded3ba61e4429d312c5f3626914ac38d94496305bcfad",
+        "0x80271bc631e77a5a2a5b8542e91dc58c1b9a750b644c042bd454143ba415a9f5",
+        1798625880000,
+        604,
+        "0xd64f4d424435dc3fe6938f9ffaea60394fc3f2aff4640241715c7f7e143dbcaf"
+      ],
+      [
+        9834082,
+        "0xcc3b103977e0570b6cee227a41a86faf8b580e38a0588cbaf7ecb256f11ba9c3",
+        "0xd55ea060d3f4fa21294ded3ba61e4429d312c5f3626914ac38d94496305bcfad",
+        1798625892000,
+        606,
+        "0x42cd10f1975964debc23a6f4ab2c6fcd391667008f1666d35fbb16726bb672f1"
+      ],
+      [
+        9834083,
+        "0xde6bca2e7bc423ad464f9e1c4e0e04b3a0682476656a8fccec5baa6ab51daa5e",
+        "0xcc3b103977e0570b6cee227a41a86faf8b580e38a0588cbaf7ecb256f11ba9c3",
+        1798625904000,
+        606,
+        "0x42cd10f1975964debc23a6f4ab2c6fcd391667008f1666d35fbb16726bb672f1"
+      ],
+      [
+        9834221,
+        "0x1a9713ecd980ddacf62429cab8d673e796b0b569544a6dfa837d3b34d44d7769",
+        "0xd37159aff73c4ab0add626ff53465433aec3c99e18578c0240485a2f767f4104",
+        1798628688000,
+        606,
+        "0x42cd10f1975964debc23a6f4ab2c6fcd391667008f1666d35fbb16726bb672f1"
+      ],
+      [
+        9834222,
+        "0xab3ad4ef6347b8c4738cbb0ae5b3b1831ba1095a41ad0f0698ca7f6789f9daec",
+        "0x1a9713ecd980ddacf62429cab8d673e796b0b569544a6dfa837d3b34d44d7769",
+        1798628700000,
+        607,
+        "0xb6434495131bfea122ee0ce11023128fddeda0a35a18b4a143563376e0fdfbce"
+      ],
+      [
+        9834223,
+        "0xad68d835757e00143eb5a47f42d720a8e97c020ac15b8e28ffd2c7fd06f76b28",
+        "0xab3ad4ef6347b8c4738cbb0ae5b3b1831ba1095a41ad0f0698ca7f6789f9daec",
+        1798628712000,
+        607,
+        "0xb6434495131bfea122ee0ce11023128fddeda0a35a18b4a143563376e0fdfbce"
+      ]
+    ]
+  },
+  "code": {
+    "9834082": {
+      "size": 2629828,
+      "blake2b256": "0x42cd10f1975964debc23a6f4ab2c6fcd391667008f1666d35fbb16726bb672f1"
+    },
+    "9834222": {
+      "size": 2629850,
+      "blake2b256": "0xb6434495131bfea122ee0ce11023128fddeda0a35a18b4a143563376e0fdfbce"
+    }
+  },
+  "github": {
+    "pr": {
+      "number": 3606,
+      "created_at": "2026-12-30T11:44:39Z",
+      "merged_at": "2026-12-30T11:55:40Z",
+      "merge_commit": "91c0a68be700dfebb0b477b45028a508df4f0494",
+      "commits": [
+        "9f22150bc83258c8ee65bb67aeaf6db2f24f5f0c",
+        "f28fe2cc5b6354987f56e90626a4657fb78a03fa"
+      ],
+      "hashes": {
+        "606": "0x42cd10f1975964debc23a6f4ab2c6fcd391667008f1666d35fbb16726bb672f1",
+        "607": "0xb6434495131bfea122ee0ce11023128fddeda0a35a18b4a143563376e0fdfbce"
+      }
+    },
+    "releases": [
+      {
+        "tag": "v606",
+        "commit": "9f22150bc83258c8ee65bb67aeaf6db2f24f5f0c",
+        "published_at": "2026-12-30T17:54:07Z",
+        "block": 9834082,
+        "risc0-zkvm": [
+          "3.1.0"
+        ],
+        "lock_sha256": "699eb62c5449665fd906d33a911d055fc4e8f7e134663b72436db4b493dcf477"
+      },
+      {
+        "tag": "v607",
+        "commit": "f28fe2cc5b6354987f56e90626a4657fb78a03fa",
+        "published_at": "2026-12-30T18:22:38Z",
+        "block": 9834222,
+        "risc0-zkvm": [
+          "3.1.0"
+        ],
+        "lock_sha256": "1495289531864816744b7c918ac3ee9ee9965bb53c2cd82b6ad6fe7883e5feeb"
+      }
+    ]
+  }
+}
