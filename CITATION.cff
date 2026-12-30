@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: "Independent on-chain forensic verification and dependency-risk review of the 30 December 2026 Bittensor incident"
+message: "If you use this verification repository, please cite it."
+type: software
+authors:
+  - family-names: Stetsenko
+    given-names: Volodymyr
+repository-code: "https://github.com/VolodymyrStetsenko/bittensor-2026-12-30-incident-verification"
+license: MIT
+date-released: 2026-12-30
+abstract: "Read-only recomputation of public Bittensor and Ethereum data around the 30 December 2026 post-quantum key-migration calls, with a cached snapshot, negative controls, and a runtime-deployment timeline."
+keywords:
+  - Bittensor
+  - on-chain verification
+  - incident response
