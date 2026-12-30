@@ -1,0 +1,26 @@
+{
+  "name": "bittensor-2026-12-30-incident-verification",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Independent on-chain forensic verification and dependency-risk review of the 30 Dec 2026 Bittensor incident",
+  "type": "module",
+  "license": "MIT",
+  "author": "Volodymyr Stetsenko",
+  "scripts": {
+    "verify": "MODE=replay OFFLINE=1 node --max-old-space-size=4096 verify.mjs",
+    "verify:eth": "MODE=replay OFFLINE=1 node verify-eth.mjs",
+    "verify:live": "MODE=live node --max-old-space-size=4096 verify.mjs && MODE=live node verify-eth.mjs",
+    "manifest": "node scripts/build-manifest.mjs",
+    "verify-manifest": "node scripts/verify-manifest.mjs",
+    "timeline": "MODE=replay OFFLINE=1 node --max-old-space-size=4096 scripts/runtime-deployment.mjs && MODE=replay node scripts/patch-adoption.mjs",
+    "timeline:live": "MODE=live node --max-old-space-size=4096 scripts/runtime-deployment.mjs && MODE=live node scripts/patch-adoption.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "reproduce": "npm run verify-manifest && npm run verify && npm run verify:eth && node scripts/inspect-proofs.mjs && npm run timeline && node scripts/write-svg.mjs && npm test"
+  },
+  "engines": {
+    "node": "24.24.0"
+  },
+  "dependencies": {
+    "@polkadot/api": "16.5.4"
+  }
+}

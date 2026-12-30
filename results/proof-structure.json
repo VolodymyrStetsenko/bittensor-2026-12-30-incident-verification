@@ -1,0 +1,99 @@
+{
+  "note": "Structural parse only. Receipt integrity was not verified. Image-id SHA-256 bytes were not searched as proof of validity.",
+  "expectedByV604Source": {
+    "tag": 1,
+    "journalBytes": 98,
+    "classicalSchemeSr25519": 0,
+    "commitmentAlgorithmByte": 1,
+    "commitmentHash": "6d02bcd2e91844ba383cf7cead4b44d3d5764f2648b1f4a72354711b1cbbfb72",
+    "genesisHash": "2f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03"
+  },
+  "proofs": [
+    {
+      "block": 9832964,
+      "account": "5G6XXKA1VYNQUYENJYjPvAzpms5p2m1kBZAtz7w5m9M1Wztn",
+      "proofBytes": 223298,
+      "tag": 1,
+      "journalOffset": 223168,
+      "journalLengthPrefix": 98,
+      "classicalScheme": 0,
+      "algorithmByte": 1,
+      "commitmentHash": "6d02bcd2e91844ba383cf7cead4b44d3d5764f2648b1f4a72354711b1cbbfb72",
+      "genesisHash": "2f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03",
+      "trailerHex": "f57f355f816d73b9c94cf5c63baa6c70a45fff10cfe3f298a9c2508dc4a06ae8",
+      "journalHex": "b254a3657e827e67e788804d19482373d03a4288461149a6dd53acdf88189f1800016d02bcd2e91844ba383cf7cead4b44d3d5764f2648b1f4a72354711b1cbbfb722f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03"
+    },
+    {
+      "block": 9833544,
+      "account": "5FS3tiGfwi2g8YhCHC2cpvJ4YyBWgXX2sjvFRk9e53PYpvaU",
+      "proofBytes": 223298,
+      "tag": 1,
+      "journalOffset": 223168,
+      "journalLengthPrefix": 98,
+      "classicalScheme": 0,
+      "algorithmByte": 1,
+      "commitmentHash": "6d02bcd2e91844ba383cf7cead4b44d3d5764f2648b1f4a72354711b1cbbfb72",
+      "genesisHash": "2f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03",
+      "trailerHex": "f57f355f816d73b9c94cf5c63baa6c70a45fff10cfe3f298a9c2508dc4a06ae8",
+      "journalHex": "94fc4c6812fe1fd906b6b5d4230b23907283a49d591ab48b040be553c4ad440000016d02bcd2e91844ba383cf7cead4b44d3d5764f2648b1f4a72354711b1cbbfb722f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03"
+    },
+    {
+      "block": 9833666,
+      "account": "5GYLM5xLj3rDmMLCYeagfbZG8Pa7V3jaxFGcPyzYc6YR7iYC",
+      "proofBytes": 223298,
+      "tag": 1,
+      "journalOffset": 223168,
+      "journalLengthPrefix": 98,
+      "classicalScheme": 0,
+      "algorithmByte": 1,
+      "commitmentHash": "6d02bcd2e91844ba383cf7cead4b44d3d5764f2648b1f4a72354711b1cbbfb72",
+      "genesisHash": "2f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03",
+      "trailerHex": "f57f355f816d73b9c94cf5c63baa6c70a45fff10cfe3f298a9c2508dc4a06ae8",
+      "journalHex": "c6036557f2c848e0b048b535bf8cbb343a76d707540aeb44d03f66669dde1a5100016d02bcd2e91844ba383cf7cead4b44d3d5764f2648b1f4a72354711b1cbbfb722f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03"
+    },
+    {
+      "block": 9833678,
+      "account": "5GYrTnhReLXCyhj7YZAWFFaDa1tZDUdnX6ZTqghNm4SSVP7K",
+      "proofBytes": 223298,
+      "tag": 1,
+      "journalOffset": 223168,
+      "journalLengthPrefix": 98,
+      "classicalScheme": 0,
+      "algorithmByte": 1,
+      "commitmentHash": "6d02bcd2e91844ba383cf7cead4b44d3d5764f2648b1f4a72354711b1cbbfb72",
+      "genesisHash": "2f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03",
+      "trailerHex": "f57f355f816d73b9c94cf5c63baa6c70a45fff10cfe3f298a9c2508dc4a06ae8",
+      "journalHex": "c668c61d45319da9df254d66d87f090480eb6721bdf3bac6daaa17fe7cef3b5400016d02bcd2e91844ba383cf7cead4b44d3d5764f2648b1f4a72354711b1cbbfb722f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03"
+    },
+    {
+      "block": 9833777,
+      "account": "5H7Tdwq3yVtv9NqdMuBmw8wQeoHVSP3VGXHKV3xwULqDt73C",
+      "proofBytes": 223298,
+      "tag": 1,
+      "journalOffset": 223168,
+      "journalLengthPrefix": 98,
+      "classicalScheme": 0,
+      "algorithmByte": 1,
+      "commitmentHash": "6d02bcd2e91844ba383cf7cead4b44d3d5764f2648b1f4a72354711b1cbbfb72",
+      "genesisHash": "2f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03",
+      "trailerHex": "f57f355f816d73b9c94cf5c63baa6c70a45fff10cfe3f298a9c2508dc4a06ae8",
+      "journalHex": "df47096fb2d052c476cfb018eca62e0e24763334bec5695558e5e40ffea743bb00016d02bcd2e91844ba383cf7cead4b44d3d5764f2648b1f4a72354711b1cbbfb722f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03"
+    },
+    {
+      "block": 9833874,
+      "account": "5GUkyA37dHnc1rEijDtvBe5yYNCpaNjaHGqB7DY9Kb2KgSj3",
+      "proofBytes": 223298,
+      "tag": 1,
+      "journalOffset": 223168,
+      "journalLengthPrefix": 98,
+      "classicalScheme": 0,
+      "algorithmByte": 1,
+      "commitmentHash": "6d02bcd2e91844ba383cf7cead4b44d3d5764f2648b1f4a72354711b1cbbfb72",
+      "genesisHash": "2f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03",
+      "trailerHex": "f57f355f816d73b9c94cf5c63baa6c70a45fff10cfe3f298a9c2508dc4a06ae8",
+      "journalHex": "c3494c8951d074c9cb783595490797f343d6aa963a359079deb137fcfcf08cdb00016d02bcd2e91844ba383cf7cead4b44d3d5764f2648b1f4a72354711b1cbbfb722f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03"
+    }
+  ],
+  "journalsUnique": 6,
+  "trailersIdentical": true
+}

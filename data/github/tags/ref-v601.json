@@ -1,0 +1,10 @@
+{
+  "ref": "refs/tags/v601",
+  "node_id": "REF_kwDOJEfHFK5yZWZzL3RhZ3MvdjYwMQ",
+  "url": "https://api.github.com/repos/RaoFoundation/subtensor/git/refs/tags/v601",
+  "object": {
+    "sha": "26b0fa5537fa93668b3292f3f00563fcc9e291f3",
+    "type": "commit",
+    "url": "https://api.github.com/repos/RaoFoundation/subtensor/git/commits/26b0fa5537fa93668b3292f3f00563fcc9e291f3"
+  }
+}

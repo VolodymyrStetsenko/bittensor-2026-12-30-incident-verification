@@ -1,0 +1,2054 @@
+{
+  "note": "First block observed at each spec version, found by binary search on state_getRuntimeVersion. This is on-chain deployment, not the GitHub release time.",
+  "method": {
+    "mode": "replay",
+    "endpoint": "data/bittensor cache",
+    "searchLow": 9690000,
+    "haltBlock": 9833943,
+    "rpc": [
+      "chain_getHeader",
+      "chain_getBlockHash",
+      "state_getRuntimeVersion",
+      "Timestamp::Now"
+    ]
+  },
+  "samples": [
+    {
+      "block": 9695241,
+      "spec": 502,
+      "timeUtc": "2026-12-10T23:58:24.000Z",
+      "hash": "0xa3b1103a83c42fd81ac4aa0b7e1a5489087e75d2395922451cdd2c88e6177740"
+    },
+    {
+      "block": 9729425,
+      "spec": 506,
+      "timeUtc": "2026-12-15T17:57:12.000Z",
+      "hash": "0x4b4d6c665d42c3c3f8554c967d1ca0ff1e300a3fb91f7151981a3fad5494e205"
+    },
+    {
+      "block": 9730747,
+      "spec": 507,
+      "timeUtc": "2026-12-15T22:21:36.000Z",
+      "hash": "0x3817f9f6f12f77f383e5c8a75ebd9623a2d9a5fadd28c13032fd98df9bca2f6c"
+    },
+    {
+      "block": 9737440,
+      "spec": 508,
+      "timeUtc": "2026-12-16T20:40:48.000Z",
+      "hash": "0x39080948f52cbb854299caabaffc3af33fa7f2cf3b17429b77362efc957c30a4"
+    },
+    {
+      "block": 9750433,
+      "spec": 509,
+      "timeUtc": "2026-12-18T16:00:48.000Z",
+      "hash": "0xbd9bc2228e256eec5071be3a1dc571fde49c36a173bfb426ed7c6421a68766bc"
+    },
+    {
+      "block": 9751811,
+      "spec": 600,
+      "timeUtc": "2026-12-18T20:36:24.000Z",
+      "hash": "0xd5a8e7ee8f1bd61034dd620853264f7f31956a2426a110566839b63b52ebc5e4"
+    },
+    {
+      "block": 9773892,
+      "spec": 601,
+      "timeUtc": "2026-12-21T22:12:36.000Z",
+      "hash": "0xf78506bf69c0de7749b59c01dc1a5fde400c9220701cf9ae176bab178b552b89"
+    },
+    {
+      "block": 9781144,
+      "spec": 602,
+      "timeUtc": "2026-12-22T22:23:00.000Z",
+      "hash": "0x0c31d458f86debfcea5130b3c81b5b6a863f267d5a4c63c16ae4ec724c8d5ad3"
+    },
+    {
+      "block": 9816432,
+      "spec": 603,
+      "timeUtc": "2026-12-27T20:00:36.000Z",
+      "hash": "0xad5320baefa7d6a5c1b2373fcb7a2dcab086eadf5fe5facf6efa276db7c37aca"
+    },
+    {
+      "block": 9830527,
+      "spec": 604,
+      "timeUtc": "2026-12-29T18:59:36.000Z",
+      "hash": "0x4cffffae6f65c83f0faa62ef24c1193990b15e43cd321c7e6cc57299b8add4d2"
+    },
+    {
+      "block": 9833943,
+      "spec": 604,
+      "timeUtc": "2026-12-30T06:22:48.000Z",
+      "hash": "0xedcf77820c8291136729b945be397088f0a70ce5f64501a39514fa6a9777fe49"
+    }
+  ],
+  "deployments": [
+    {
+      "spec": 502,
+      "firstBlock": 9695241,
+      "hash": "0xa3b1103a83c42fd81ac4aa0b7e1a5489087e75d2395922451cdd2c88e6177740",
+      "timeUtc": "2026-12-10T23:58:24.000Z",
+      "previousBlock": 9695240,
+      "previousSpec": 501
+    },
+    {
+      "spec": 506,
+      "firstBlock": 9729425,
+      "hash": "0x4b4d6c665d42c3c3f8554c967d1ca0ff1e300a3fb91f7151981a3fad5494e205",
+      "timeUtc": "2026-12-15T17:57:12.000Z",
+      "previousBlock": 9729424,
+      "previousSpec": 502
+    },
+    {
+      "spec": 507,
+      "firstBlock": 9730747,
+      "hash": "0x3817f9f6f12f77f383e5c8a75ebd9623a2d9a5fadd28c13032fd98df9bca2f6c",
+      "timeUtc": "2026-12-15T22:21:36.000Z",
+      "previousBlock": 9730746,
+      "previousSpec": 506
+    },
+    {
+      "spec": 508,
+      "firstBlock": 9737440,
+      "hash": "0x39080948f52cbb854299caabaffc3af33fa7f2cf3b17429b77362efc957c30a4",
+      "timeUtc": "2026-12-16T20:40:48.000Z",
+      "previousBlock": 9737439,
+      "previousSpec": 507
+    },
+    {
+      "spec": 509,
+      "firstBlock": 9750433,
+      "hash": "0xbd9bc2228e256eec5071be3a1dc571fde49c36a173bfb426ed7c6421a68766bc",
+      "timeUtc": "2026-12-18T16:00:48.000Z",
+      "previousBlock": 9750432,
+      "previousSpec": 508
+    },
+    {
+      "spec": 600,
+      "firstBlock": 9751811,
+      "hash": "0xd5a8e7ee8f1bd61034dd620853264f7f31956a2426a110566839b63b52ebc5e4",
+      "timeUtc": "2026-12-18T20:36:24.000Z",
+      "previousBlock": 9751810,
+      "previousSpec": 509
+    },
+    {
+      "spec": 601,
+      "firstBlock": 9773892,
+      "hash": "0xf78506bf69c0de7749b59c01dc1a5fde400c9220701cf9ae176bab178b552b89",
+      "timeUtc": "2026-12-21T22:12:36.000Z",
+      "previousBlock": 9773891,
+      "previousSpec": 600
+    },
+    {
+      "spec": 602,
+      "firstBlock": 9781144,
+      "hash": "0x0c31d458f86debfcea5130b3c81b5b6a863f267d5a4c63c16ae4ec724c8d5ad3",
+      "timeUtc": "2026-12-22T22:23:00.000Z",
+      "previousBlock": 9781143,
+      "previousSpec": 601
+    },
+    {
+      "spec": 603,
+      "firstBlock": 9816432,
+      "hash": "0xad5320baefa7d6a5c1b2373fcb7a2dcab086eadf5fe5facf6efa276db7c37aca",
+      "timeUtc": "2026-12-27T20:00:36.000Z",
+      "previousBlock": 9816431,
+      "previousSpec": 602
+    },
+    {
+      "spec": 604,
+      "firstBlock": 9830527,
+      "hash": "0x4cffffae6f65c83f0faa62ef24c1193990b15e43cd321c7e6cc57299b8add4d2",
+      "timeUtc": "2026-12-29T18:59:36.000Z",
+      "previousBlock": 9830526,
+      "previousSpec": 603
+    }
+  ],
+  "halt": {
+    "block": 9833943,
+    "hash": "0xedcf77820c8291136729b945be397088f0a70ce5f64501a39514fa6a9777fe49",
+    "spec": 604,
+    "timeUtc": "2026-12-30T06:22:48.000Z",
+    "timeUtcDisplay": "2026-12-30 06:22:48Z"
+  },
+  "probeCount": 211,
+  "probes": [
+    {
+      "block": 9690000,
+      "hash": "0xc31076b788b40567e8e62f89c933958dd98c034eb16a393104ba0500c2d23914",
+      "spec": 499,
+      "timeUtc": "2026-12-10T06:30:12.000Z",
+      "timeUtcDisplay": "2026-12-10 06:30:12Z",
+      "role": "search-low"
+    },
+    {
+      "block": 9833943,
+      "hash": "0xedcf77820c8291136729b945be397088f0a70ce5f64501a39514fa6a9777fe49",
+      "spec": 604,
+      "timeUtc": "2026-12-30T06:22:48.000Z",
+      "timeUtcDisplay": "2026-12-30 06:22:48Z",
+      "role": "halt"
+    },
+    {
+      "block": 9761971,
+      "hash": "0x4839436a4b97c5d90c4e119e5cf2d8ac84fc71fcc0ab2b41ac27ad90984de5b5",
+      "spec": 600,
+      "timeUtc": "2026-12-20T06:28:24.000Z",
+      "timeUtcDisplay": "2026-12-20 06:28:24Z",
+      "role": "binary-search",
+      "targetSpec": 502
+    },
+    {
+      "block": 9725985,
+      "hash": "0xd9e9d1a172ff9f6d95dac70cc04cb895ffdc43d4b283765af3183bafc2b7e2f0",
+      "spec": 502,
+      "timeUtc": "2026-12-15T06:29:12.000Z",
+      "timeUtcDisplay": "2026-12-15 06:29:12Z",
+      "role": "binary-search",
+      "targetSpec": 502
+    },
+    {
+      "block": 9707992,
+      "hash": "0x06c4e9838f1204c873ee7d37f2715c60053c685845f5727d5029c7a30e5884dd",
+      "spec": 502,
+      "timeUtc": "2026-12-12T18:29:24.000Z",
+      "timeUtcDisplay": "2026-12-12 18:29:24Z",
+      "role": "binary-search",
+      "targetSpec": 502
+    },
+    {
+      "block": 9698996,
+      "hash": "0x1162c9add6ab435ed0a900e5781df4c01dca09031818405f840bc574ddb66066",
+      "spec": 502,
+      "timeUtc": "2026-12-11T12:29:24.000Z",
+      "timeUtcDisplay": "2026-12-11 12:29:24Z",
+      "role": "binary-search",
+      "targetSpec": 502
+    },
+    {
+      "block": 9694498,
+      "hash": "0x3bcc910023a39df63286a3117a443311cbed5e533a6f98c85c2309ac88685054",
+      "spec": 501,
+      "timeUtc": "2026-12-10T21:29:48.000Z",
+      "timeUtcDisplay": "2026-12-10 21:29:48Z",
+      "role": "binary-search",
+      "targetSpec": 502
+    },
+    {
+      "block": 9696747,
+      "hash": "0x209b0bc9fb3113b803ad56a768bcb98c0a91bb6e55d5451a4675707021f6a48c",
+      "spec": 502,
+      "timeUtc": "2026-12-11T04:59:36.000Z",
+      "timeUtcDisplay": "2026-12-11 04:59:36Z",
+      "role": "binary-search",
+      "targetSpec": 502
+    },
+    {
+      "block": 9695623,
+      "hash": "0x7cab3c3dbe92943442a15e7257f8d4e8870e4bd6e7a6245d2d3dd4a8c80e7e3c",
+      "spec": 502,
+      "timeUtc": "2026-12-11T01:14:48.001Z",
+      "timeUtcDisplay": "2026-12-11 01:14:48.001Z",
+      "role": "binary-search",
+      "targetSpec": 502
+    },
+    {
+      "block": 9695061,
+      "hash": "0x8cd8de52c31851f4ea9a116122bdaae72686358c09f3d8c9ff14401bef660a84",
+      "spec": 501,
+      "timeUtc": "2026-12-10T23:22:24.001Z",
+      "timeUtcDisplay": "2026-12-10 23:22:24.001Z",
+      "role": "binary-search",
+      "targetSpec": 502
+    },
+    {
+      "block": 9695342,
+      "hash": "0x4ca7e33e4e13a370f957c8c77fb3d16f1e52c89a4487c51d3dfc17aa8fc893f0",
+      "spec": 502,
+      "timeUtc": "2026-12-11T00:18:36.000Z",
+      "timeUtcDisplay": "2026-12-11 00:18:36Z",
+      "role": "binary-search",
+      "targetSpec": 502
+    },
+    {
+      "block": 9695202,
+      "hash": "0xf6496a45d6d6ed2d97d9053e4c25edf30f7db4f75519334bc993ef4cc03798ff",
+      "spec": 501,
+      "timeUtc": "2026-12-10T23:50:36.000Z",
+      "timeUtcDisplay": "2026-12-10 23:50:36Z",
+      "role": "binary-search",
+      "targetSpec": 502
+    },
+    {
+      "block": 9695272,
+      "hash": "0xf4c0f1661f5c897214bc1d5af1a502900a8f09c0ee6f87a16631703f194005fd",
+      "spec": 502,
+      "timeUtc": "2026-12-11T00:04:36.000Z",
+      "timeUtcDisplay": "2026-12-11 00:04:36Z",
+      "role": "binary-search",
+      "targetSpec": 502
+    },
+    {
+      "block": 9695237,
+      "hash": "0x8072d68e26168ca15bc83d33d70423ce5399c9876ebb65e21100746e1669b0ed",
+      "spec": 501,
+      "timeUtc": "2026-12-10T23:57:36.000Z",
+      "timeUtcDisplay": "2026-12-10 23:57:36Z",
+      "role": "binary-search",
+      "targetSpec": 502
+    },
+    {
+      "block": 9695255,
+      "hash": "0x84f3052aec2cdfd85ed8f61c80ad62cd0e5ed04a0ba0244e9088d7fd648afbcb",
+      "spec": 502,
+      "timeUtc": "2026-12-11T00:01:12.000Z",
+      "timeUtcDisplay": "2026-12-11 00:01:12Z",
+      "role": "binary-search",
+      "targetSpec": 502
+    },
+    {
+      "block": 9695246,
+      "hash": "0x42fad1bf55359cbe6432d24b8b6aebb2dac8605c67a6defad2f8f08925764040",
+      "spec": 502,
+      "timeUtc": "2026-12-10T23:59:24.000Z",
+      "timeUtcDisplay": "2026-12-10 23:59:24Z",
+      "role": "binary-search",
+      "targetSpec": 502
+    },
+    {
+      "block": 9695242,
+      "hash": "0x0fad50347116cc762513acfc7473b1bd69a1c8149c73b34c9534a241f5e4b474",
+      "spec": 502,
+      "timeUtc": "2026-12-10T23:58:36.000Z",
+      "timeUtcDisplay": "2026-12-10 23:58:36Z",
+      "role": "binary-search",
+      "targetSpec": 502
+    },
+    {
+      "block": 9695240,
+      "hash": "0xdf6a20b03c26a2de2eb58d2e50853ea83aff116ee8be71308924fd4fcad77ff5",
+      "spec": 501,
+      "timeUtc": "2026-12-10T23:58:12.001Z",
+      "timeUtcDisplay": "2026-12-10 23:58:12.001Z",
+      "role": "binary-search",
+      "targetSpec": 502
+    },
+    {
+      "block": 9695241,
+      "hash": "0xa3b1103a83c42fd81ac4aa0b7e1a5489087e75d2395922451cdd2c88e6177740",
+      "spec": 502,
+      "timeUtc": "2026-12-10T23:58:24.000Z",
+      "timeUtcDisplay": "2026-12-10 23:58:24Z",
+      "role": "binary-search",
+      "targetSpec": 502
+    },
+    {
+      "block": 9695241,
+      "hash": "0xa3b1103a83c42fd81ac4aa0b7e1a5489087e75d2395922451cdd2c88e6177740",
+      "spec": 502,
+      "timeUtc": "2026-12-10T23:58:24.000Z",
+      "timeUtcDisplay": "2026-12-10 23:58:24Z",
+      "role": "first-block",
+      "targetSpec": 502
+    },
+    {
+      "block": 9695240,
+      "hash": "0xdf6a20b03c26a2de2eb58d2e50853ea83aff116ee8be71308924fd4fcad77ff5",
+      "spec": 501,
+      "timeUtc": "2026-12-10T23:58:12.001Z",
+      "timeUtcDisplay": "2026-12-10 23:58:12.001Z",
+      "role": "previous-block",
+      "targetSpec": 502
+    },
+    {
+      "block": 9690000,
+      "hash": "0xc31076b788b40567e8e62f89c933958dd98c034eb16a393104ba0500c2d23914",
+      "spec": 499,
+      "timeUtc": "2026-12-10T06:30:12.000Z",
+      "timeUtcDisplay": "2026-12-10 06:30:12Z",
+      "role": "search-low"
+    },
+    {
+      "block": 9833943,
+      "hash": "0xedcf77820c8291136729b945be397088f0a70ce5f64501a39514fa6a9777fe49",
+      "spec": 604,
+      "timeUtc": "2026-12-30T06:22:48.000Z",
+      "timeUtcDisplay": "2026-12-30 06:22:48Z",
+      "role": "halt"
+    },
+    {
+      "block": 9761971,
+      "hash": "0x4839436a4b97c5d90c4e119e5cf2d8ac84fc71fcc0ab2b41ac27ad90984de5b5",
+      "spec": 600,
+      "timeUtc": "2026-12-20T06:28:24.000Z",
+      "timeUtcDisplay": "2026-12-20 06:28:24Z",
+      "role": "binary-search",
+      "targetSpec": 506
+    },
+    {
+      "block": 9725985,
+      "hash": "0xd9e9d1a172ff9f6d95dac70cc04cb895ffdc43d4b283765af3183bafc2b7e2f0",
+      "spec": 502,
+      "timeUtc": "2026-12-15T06:29:12.000Z",
+      "timeUtcDisplay": "2026-12-15 06:29:12Z",
+      "role": "binary-search",
+      "targetSpec": 506
+    },
+    {
+      "block": 9743978,
+      "hash": "0xdcd4e1f693ad31048140d3729ca015d93a24145187601912ce9802f57ca6d3d5",
+      "spec": 508,
+      "timeUtc": "2026-12-17T18:29:48.000Z",
+      "timeUtcDisplay": "2026-12-17 18:29:48Z",
+      "role": "binary-search",
+      "targetSpec": 506
+    },
+    {
+      "block": 9734982,
+      "hash": "0x58b58ebc9a01ef93d957c62ea1fed9db3427d3bef118c2278039517e040a0466",
+      "spec": 507,
+      "timeUtc": "2026-12-16T12:28:48.000Z",
+      "timeUtcDisplay": "2026-12-16 12:28:48Z",
+      "role": "binary-search",
+      "targetSpec": 506
+    },
+    {
+      "block": 9730484,
+      "hash": "0xb5b0ee3b30899d8999cd129c1e04bd145f2c714e066c3a9444756021c052835c",
+      "spec": 506,
+      "timeUtc": "2026-12-15T21:29:00.000Z",
+      "timeUtcDisplay": "2026-12-15 21:29:00Z",
+      "role": "binary-search",
+      "targetSpec": 506
+    },
+    {
+      "block": 9728235,
+      "hash": "0x01d5e6ebc1d4878dfd29f9470d2dc0406d90697797767a9268b63300d68f14eb",
+      "spec": 502,
+      "timeUtc": "2026-12-15T13:59:12.000Z",
+      "timeUtcDisplay": "2026-12-15 13:59:12Z",
+      "role": "binary-search",
+      "targetSpec": 506
+    },
+    {
+      "block": 9729360,
+      "hash": "0x1f93334b50a289ed1ff91eebd8d20539c1b99b738ab73746a63a8db1679de91b",
+      "spec": 502,
+      "timeUtc": "2026-12-15T17:44:12.000Z",
+      "timeUtcDisplay": "2026-12-15 17:44:12Z",
+      "role": "binary-search",
+      "targetSpec": 506
+    },
+    {
+      "block": 9729922,
+      "hash": "0x704bccc7fdfc01675a1c53803918d75d3bc9524e51580e09fa01cba5413f9410",
+      "spec": 506,
+      "timeUtc": "2026-12-15T19:36:36.000Z",
+      "timeUtcDisplay": "2026-12-15 19:36:36Z",
+      "role": "binary-search",
+      "targetSpec": 506
+    },
+    {
+      "block": 9729641,
+      "hash": "0xb0ba3f9c853ab0f3adf446a48f1df870f3d4e007a442bb0d8503808241f4a4bc",
+      "spec": 506,
+      "timeUtc": "2026-12-15T18:40:24.000Z",
+      "timeUtcDisplay": "2026-12-15 18:40:24Z",
+      "role": "binary-search",
+      "targetSpec": 506
+    },
+    {
+      "block": 9729501,
+      "hash": "0xa0574ced9f62ad9caa5770211b8d81d77aaff3b3b3dba181d60ef44d1019dc0b",
+      "spec": 506,
+      "timeUtc": "2026-12-15T18:12:24.000Z",
+      "timeUtcDisplay": "2026-12-15 18:12:24Z",
+      "role": "binary-search",
+      "targetSpec": 506
+    },
+    {
+      "block": 9729431,
+      "hash": "0xc2a5e49c9c23bb5f6e13eaf6e3b6e16207d2250093feb510badf4e356d0526a6",
+      "spec": 506,
+      "timeUtc": "2026-12-15T17:58:24.000Z",
+      "timeUtcDisplay": "2026-12-15 17:58:24Z",
+      "role": "binary-search",
+      "targetSpec": 506
+    },
+    {
+      "block": 9729396,
+      "hash": "0x7bdf0681baaa74ae1de24164d26f70356eefd420f0a60c5a2c73f61a8399108d",
+      "spec": 502,
+      "timeUtc": "2026-12-15T17:51:24.000Z",
+      "timeUtcDisplay": "2026-12-15 17:51:24Z",
+      "role": "binary-search",
+      "targetSpec": 506
+    },
+    {
+      "block": 9729414,
+      "hash": "0x900f6517f523f4b62a6e534b6c06dbc7eb1d4ad9f2a9cb6859a66c7f5f2c1ef4",
+      "spec": 502,
+      "timeUtc": "2026-12-15T17:55:00.000Z",
+      "timeUtcDisplay": "2026-12-15 17:55:00Z",
+      "role": "binary-search",
+      "targetSpec": 506
+    },
+    {
+      "block": 9729423,
+      "hash": "0xc258b9ee1a920797c03f5732f9495f191459b11b3706747d5c288afde917a18e",
+      "spec": 502,
+      "timeUtc": "2026-12-15T17:56:48.000Z",
+      "timeUtcDisplay": "2026-12-15 17:56:48Z",
+      "role": "binary-search",
+      "targetSpec": 506
+    },
+    {
+      "block": 9729427,
+      "hash": "0x875121ff564e17224687421b9371b00d4a853784a59a0934bc839cb04bcd810f",
+      "spec": 506,
+      "timeUtc": "2026-12-15T17:57:36.000Z",
+      "timeUtcDisplay": "2026-12-15 17:57:36Z",
+      "role": "binary-search",
+      "targetSpec": 506
+    },
+    {
+      "block": 9729425,
+      "hash": "0x4b4d6c665d42c3c3f8554c967d1ca0ff1e300a3fb91f7151981a3fad5494e205",
+      "spec": 506,
+      "timeUtc": "2026-12-15T17:57:12.000Z",
+      "timeUtcDisplay": "2026-12-15 17:57:12Z",
+      "role": "binary-search",
+      "targetSpec": 506
+    },
+    {
+      "block": 9729424,
+      "hash": "0xedecb157846ad78292e5ca45aaaa7d358344b352efbfbed7d745ff77930ec92b",
+      "spec": 502,
+      "timeUtc": "2026-12-15T17:57:00.000Z",
+      "timeUtcDisplay": "2026-12-15 17:57:00Z",
+      "role": "binary-search",
+      "targetSpec": 506
+    },
+    {
+      "block": 9729425,
+      "hash": "0x4b4d6c665d42c3c3f8554c967d1ca0ff1e300a3fb91f7151981a3fad5494e205",
+      "spec": 506,
+      "timeUtc": "2026-12-15T17:57:12.000Z",
+      "timeUtcDisplay": "2026-12-15 17:57:12Z",
+      "role": "first-block",
+      "targetSpec": 506
+    },
+    {
+      "block": 9729424,
+      "hash": "0xedecb157846ad78292e5ca45aaaa7d358344b352efbfbed7d745ff77930ec92b",
+      "spec": 502,
+      "timeUtc": "2026-12-15T17:57:00.000Z",
+      "timeUtcDisplay": "2026-12-15 17:57:00Z",
+      "role": "previous-block",
+      "targetSpec": 506
+    },
+    {
+      "block": 9690000,
+      "hash": "0xc31076b788b40567e8e62f89c933958dd98c034eb16a393104ba0500c2d23914",
+      "spec": 499,
+      "timeUtc": "2026-12-10T06:30:12.000Z",
+      "timeUtcDisplay": "2026-12-10 06:30:12Z",
+      "role": "search-low"
+    },
+    {
+      "block": 9833943,
+      "hash": "0xedcf77820c8291136729b945be397088f0a70ce5f64501a39514fa6a9777fe49",
+      "spec": 604,
+      "timeUtc": "2026-12-30T06:22:48.000Z",
+      "timeUtcDisplay": "2026-12-30 06:22:48Z",
+      "role": "halt"
+    },
+    {
+      "block": 9761971,
+      "hash": "0x4839436a4b97c5d90c4e119e5cf2d8ac84fc71fcc0ab2b41ac27ad90984de5b5",
+      "spec": 600,
+      "timeUtc": "2026-12-20T06:28:24.000Z",
+      "timeUtcDisplay": "2026-12-20 06:28:24Z",
+      "role": "binary-search",
+      "targetSpec": 507
+    },
+    {
+      "block": 9725985,
+      "hash": "0xd9e9d1a172ff9f6d95dac70cc04cb895ffdc43d4b283765af3183bafc2b7e2f0",
+      "spec": 502,
+      "timeUtc": "2026-12-15T06:29:12.000Z",
+      "timeUtcDisplay": "2026-12-15 06:29:12Z",
+      "role": "binary-search",
+      "targetSpec": 507
+    },
+    {
+      "block": 9743978,
+      "hash": "0xdcd4e1f693ad31048140d3729ca015d93a24145187601912ce9802f57ca6d3d5",
+      "spec": 508,
+      "timeUtc": "2026-12-17T18:29:48.000Z",
+      "timeUtcDisplay": "2026-12-17 18:29:48Z",
+      "role": "binary-search",
+      "targetSpec": 507
+    },
+    {
+      "block": 9734982,
+      "hash": "0x58b58ebc9a01ef93d957c62ea1fed9db3427d3bef118c2278039517e040a0466",
+      "spec": 507,
+      "timeUtc": "2026-12-16T12:28:48.000Z",
+      "timeUtcDisplay": "2026-12-16 12:28:48Z",
+      "role": "binary-search",
+      "targetSpec": 507
+    },
+    {
+      "block": 9730484,
+      "hash": "0xb5b0ee3b30899d8999cd129c1e04bd145f2c714e066c3a9444756021c052835c",
+      "spec": 506,
+      "timeUtc": "2026-12-15T21:29:00.000Z",
+      "timeUtcDisplay": "2026-12-15 21:29:00Z",
+      "role": "binary-search",
+      "targetSpec": 507
+    },
+    {
+      "block": 9732733,
+      "hash": "0x3b2917c6712a245c5da74c1a120c20c64395868988153380410422042b25a71f",
+      "spec": 507,
+      "timeUtc": "2026-12-16T04:58:48.000Z",
+      "timeUtcDisplay": "2026-12-16 04:58:48Z",
+      "role": "binary-search",
+      "targetSpec": 507
+    },
+    {
+      "block": 9731609,
+      "hash": "0x47c26fbb5198c386f841a432c0d0e15e4bca472a05a5427951ba8da9433d90f6",
+      "spec": 507,
+      "timeUtc": "2026-12-16T01:14:00.000Z",
+      "timeUtcDisplay": "2026-12-16 01:14:00Z",
+      "role": "binary-search",
+      "targetSpec": 507
+    },
+    {
+      "block": 9731047,
+      "hash": "0xb8a4e836325795c8afe426d41c53aa1c1af486db206daf10173145fb58f7a1c2",
+      "spec": 507,
+      "timeUtc": "2026-12-15T23:21:36.000Z",
+      "timeUtcDisplay": "2026-12-15 23:21:36Z",
+      "role": "binary-search",
+      "targetSpec": 507
+    },
+    {
+      "block": 9730766,
+      "hash": "0x518b4a85b9862f88e7907d6e845e1212cbeb8dd9287e5e319049b8eaf3086888",
+      "spec": 507,
+      "timeUtc": "2026-12-15T22:25:24.000Z",
+      "timeUtcDisplay": "2026-12-15 22:25:24Z",
+      "role": "binary-search",
+      "targetSpec": 507
+    },
+    {
+      "block": 9730625,
+      "hash": "0xace18f5221918d36bc935704db81a83fdb881114804ac8355da5631243d3d72a",
+      "spec": 506,
+      "timeUtc": "2026-12-15T21:57:12.001Z",
+      "timeUtcDisplay": "2026-12-15 21:57:12.001Z",
+      "role": "binary-search",
+      "targetSpec": 507
+    },
+    {
+      "block": 9730696,
+      "hash": "0xb9adee1ba8d67d7fe455befbee033655e762f6b56fb332800a8048ba37d7375b",
+      "spec": 506,
+      "timeUtc": "2026-12-15T22:11:24.000Z",
+      "timeUtcDisplay": "2026-12-15 22:11:24Z",
+      "role": "binary-search",
+      "targetSpec": 507
+    },
+    {
+      "block": 9730731,
+      "hash": "0xfee3803f340ca64267f7b8bc62f0ff0c7a943edc644bd3c8767144f85e177923",
+      "spec": 506,
+      "timeUtc": "2026-12-15T22:18:24.001Z",
+      "timeUtcDisplay": "2026-12-15 22:18:24.001Z",
+      "role": "binary-search",
+      "targetSpec": 507
+    },
+    {
+      "block": 9730749,
+      "hash": "0x241e23991f8a8653f81b6aafe855270ce72275253b1408b8bf0d93a4d2bc1b40",
+      "spec": 507,
+      "timeUtc": "2026-12-15T22:22:00.000Z",
+      "timeUtcDisplay": "2026-12-15 22:22:00Z",
+      "role": "binary-search",
+      "targetSpec": 507
+    },
+    {
+      "block": 9730740,
+      "hash": "0x86c083f355df29e6c425cda10c5c9cba82c8b15ebdaaa51a86e3c67884f46eeb",
+      "spec": 506,
+      "timeUtc": "2026-12-15T22:20:12.000Z",
+      "timeUtcDisplay": "2026-12-15 22:20:12Z",
+      "role": "binary-search",
+      "targetSpec": 507
+    },
+    {
+      "block": 9730745,
+      "hash": "0xdaca1028a8e6c40f24b8c8da581dc0620f8e592ca25a415510dc72d073445bbd",
+      "spec": 506,
+      "timeUtc": "2026-12-15T22:21:12.000Z",
+      "timeUtcDisplay": "2026-12-15 22:21:12Z",
+      "role": "binary-search",
+      "targetSpec": 507
+    },
+    {
+      "block": 9730747,
+      "hash": "0x3817f9f6f12f77f383e5c8a75ebd9623a2d9a5fadd28c13032fd98df9bca2f6c",
+      "spec": 507,
+      "timeUtc": "2026-12-15T22:21:36.000Z",
+      "timeUtcDisplay": "2026-12-15 22:21:36Z",
+      "role": "binary-search",
+      "targetSpec": 507
+    },
+    {
+      "block": 9730746,
+      "hash": "0x9cc84651b4c9ee0a10567ef28bfb85b7d9a387b666132d31bdb1c3a024398d5c",
+      "spec": 506,
+      "timeUtc": "2026-12-15T22:21:24.000Z",
+      "timeUtcDisplay": "2026-12-15 22:21:24Z",
+      "role": "binary-search",
+      "targetSpec": 507
+    },
+    {
+      "block": 9730747,
+      "hash": "0x3817f9f6f12f77f383e5c8a75ebd9623a2d9a5fadd28c13032fd98df9bca2f6c",
+      "spec": 507,
+      "timeUtc": "2026-12-15T22:21:36.000Z",
+      "timeUtcDisplay": "2026-12-15 22:21:36Z",
+      "role": "first-block",
+      "targetSpec": 507
+    },
+    {
+      "block": 9730746,
+      "hash": "0x9cc84651b4c9ee0a10567ef28bfb85b7d9a387b666132d31bdb1c3a024398d5c",
+      "spec": 506,
+      "timeUtc": "2026-12-15T22:21:24.000Z",
+      "timeUtcDisplay": "2026-12-15 22:21:24Z",
+      "role": "previous-block",
+      "targetSpec": 507
+    },
+    {
+      "block": 9690000,
+      "hash": "0xc31076b788b40567e8e62f89c933958dd98c034eb16a393104ba0500c2d23914",
+      "spec": 499,
+      "timeUtc": "2026-12-10T06:30:12.000Z",
+      "timeUtcDisplay": "2026-12-10 06:30:12Z",
+      "role": "search-low"
+    },
+    {
+      "block": 9833943,
+      "hash": "0xedcf77820c8291136729b945be397088f0a70ce5f64501a39514fa6a9777fe49",
+      "spec": 604,
+      "timeUtc": "2026-12-30T06:22:48.000Z",
+      "timeUtcDisplay": "2026-12-30 06:22:48Z",
+      "role": "halt"
+    },
+    {
+      "block": 9761971,
+      "hash": "0x4839436a4b97c5d90c4e119e5cf2d8ac84fc71fcc0ab2b41ac27ad90984de5b5",
+      "spec": 600,
+      "timeUtc": "2026-12-20T06:28:24.000Z",
+      "timeUtcDisplay": "2026-12-20 06:28:24Z",
+      "role": "binary-search",
+      "targetSpec": 508
+    },
+    {
+      "block": 9725985,
+      "hash": "0xd9e9d1a172ff9f6d95dac70cc04cb895ffdc43d4b283765af3183bafc2b7e2f0",
+      "spec": 502,
+      "timeUtc": "2026-12-15T06:29:12.000Z",
+      "timeUtcDisplay": "2026-12-15 06:29:12Z",
+      "role": "binary-search",
+      "targetSpec": 508
+    },
+    {
+      "block": 9743978,
+      "hash": "0xdcd4e1f693ad31048140d3729ca015d93a24145187601912ce9802f57ca6d3d5",
+      "spec": 508,
+      "timeUtc": "2026-12-17T18:29:48.000Z",
+      "timeUtcDisplay": "2026-12-17 18:29:48Z",
+      "role": "binary-search",
+      "targetSpec": 508
+    },
+    {
+      "block": 9734982,
+      "hash": "0x58b58ebc9a01ef93d957c62ea1fed9db3427d3bef118c2278039517e040a0466",
+      "spec": 507,
+      "timeUtc": "2026-12-16T12:28:48.000Z",
+      "timeUtcDisplay": "2026-12-16 12:28:48Z",
+      "role": "binary-search",
+      "targetSpec": 508
+    },
+    {
+      "block": 9739480,
+      "hash": "0x923d07e45315cbd95c40c67e132786dbfa16fe8f576f2744c49cdb36a616cb62",
+      "spec": 508,
+      "timeUtc": "2026-12-17T03:30:12.000Z",
+      "timeUtcDisplay": "2026-12-17 03:30:12Z",
+      "role": "binary-search",
+      "targetSpec": 508
+    },
+    {
+      "block": 9737231,
+      "hash": "0x4e3c563eb5deb839e045a3afd32317196f3f404d28d7f9c4c6052dfc60c07870",
+      "spec": 507,
+      "timeUtc": "2026-12-16T19:58:48.000Z",
+      "timeUtcDisplay": "2026-12-16 19:58:48Z",
+      "role": "binary-search",
+      "targetSpec": 508
+    },
+    {
+      "block": 9738356,
+      "hash": "0xaa52826b7814dd9e2ab0e39f623e60e0ca05e29f23e6671c2acee0323c5b966d",
+      "spec": 508,
+      "timeUtc": "2026-12-16T23:44:00.000Z",
+      "timeUtcDisplay": "2026-12-16 23:44:00Z",
+      "role": "binary-search",
+      "targetSpec": 508
+    },
+    {
+      "block": 9737794,
+      "hash": "0x293bbe115103ca10de40342d46783e4be93d0566944238299ec4022d1ce506b7",
+      "spec": 508,
+      "timeUtc": "2026-12-16T21:51:36.000Z",
+      "timeUtcDisplay": "2026-12-16 21:51:36Z",
+      "role": "binary-search",
+      "targetSpec": 508
+    },
+    {
+      "block": 9737513,
+      "hash": "0x098c13014b50c3bf88f12fdd1eca4dfa46d95cdda16830c2ada9e813a8144720",
+      "spec": 508,
+      "timeUtc": "2026-12-16T20:55:24.000Z",
+      "timeUtcDisplay": "2026-12-16 20:55:24Z",
+      "role": "binary-search",
+      "targetSpec": 508
+    },
+    {
+      "block": 9737372,
+      "hash": "0x6d88ba1b64512aa7b76f44407a8038cbdb56c64e65ff410572de04f757a5d2f7",
+      "spec": 507,
+      "timeUtc": "2026-12-16T20:27:00.000Z",
+      "timeUtcDisplay": "2026-12-16 20:27:00Z",
+      "role": "binary-search",
+      "targetSpec": 508
+    },
+    {
+      "block": 9737443,
+      "hash": "0x56609f0cc72f1a48f1d74391821fd89a7827fbcb899d97839b94b00ace37acb9",
+      "spec": 508,
+      "timeUtc": "2026-12-16T20:41:24.000Z",
+      "timeUtcDisplay": "2026-12-16 20:41:24Z",
+      "role": "binary-search",
+      "targetSpec": 508
+    },
+    {
+      "block": 9737408,
+      "hash": "0x779dd754fc883ff13379bd93d2a21cfa98a043e2ec69f392f2dab6bb97843547",
+      "spec": 507,
+      "timeUtc": "2026-12-16T20:34:12.000Z",
+      "timeUtcDisplay": "2026-12-16 20:34:12Z",
+      "role": "binary-search",
+      "targetSpec": 508
+    },
+    {
+      "block": 9737426,
+      "hash": "0xae27e208d0f7fb4ac159b53f55157a5c336e38c097463bf54eb3a19b299ee6cb",
+      "spec": 507,
+      "timeUtc": "2026-12-16T20:37:48.000Z",
+      "timeUtcDisplay": "2026-12-16 20:37:48Z",
+      "role": "binary-search",
+      "targetSpec": 508
+    },
+    {
+      "block": 9737435,
+      "hash": "0x08de4aade41a3eecd8a2281fde1550a0eb9134ed9d3b7eeec9ff3dbb6b91cd1d",
+      "spec": 507,
+      "timeUtc": "2026-12-16T20:39:36.000Z",
+      "timeUtcDisplay": "2026-12-16 20:39:36Z",
+      "role": "binary-search",
+      "targetSpec": 508
+    },
+    {
+      "block": 9737439,
+      "hash": "0xedfaa22b1df00eaa5946bd50645197143d0d869eb9535312b5dad0fb9363f77b",
+      "spec": 507,
+      "timeUtc": "2026-12-16T20:40:24.000Z",
+      "timeUtcDisplay": "2026-12-16 20:40:24Z",
+      "role": "binary-search",
+      "targetSpec": 508
+    },
+    {
+      "block": 9737441,
+      "hash": "0xfce37a4b6f11a08dd42512b2b7bf91e90fea95fabe52d8823867b63350d9138c",
+      "spec": 508,
+      "timeUtc": "2026-12-16T20:41:00.000Z",
+      "timeUtcDisplay": "2026-12-16 20:41:00Z",
+      "role": "binary-search",
+      "targetSpec": 508
+    },
+    {
+      "block": 9737440,
+      "hash": "0x39080948f52cbb854299caabaffc3af33fa7f2cf3b17429b77362efc957c30a4",
+      "spec": 508,
+      "timeUtc": "2026-12-16T20:40:48.000Z",
+      "timeUtcDisplay": "2026-12-16 20:40:48Z",
+      "role": "binary-search",
+      "targetSpec": 508
+    },
+    {
+      "block": 9737440,
+      "hash": "0x39080948f52cbb854299caabaffc3af33fa7f2cf3b17429b77362efc957c30a4",
+      "spec": 508,
+      "timeUtc": "2026-12-16T20:40:48.000Z",
+      "timeUtcDisplay": "2026-12-16 20:40:48Z",
+      "role": "first-block",
+      "targetSpec": 508
+    },
+    {
+      "block": 9737439,
+      "hash": "0xedfaa22b1df00eaa5946bd50645197143d0d869eb9535312b5dad0fb9363f77b",
+      "spec": 507,
+      "timeUtc": "2026-12-16T20:40:24.000Z",
+      "timeUtcDisplay": "2026-12-16 20:40:24Z",
+      "role": "previous-block",
+      "targetSpec": 508
+    },
+    {
+      "block": 9690000,
+      "hash": "0xc31076b788b40567e8e62f89c933958dd98c034eb16a393104ba0500c2d23914",
+      "spec": 499,
+      "timeUtc": "2026-12-10T06:30:12.000Z",
+      "timeUtcDisplay": "2026-12-10 06:30:12Z",
+      "role": "search-low"
+    },
+    {
+      "block": 9833943,
+      "hash": "0xedcf77820c8291136729b945be397088f0a70ce5f64501a39514fa6a9777fe49",
+      "spec": 604,
+      "timeUtc": "2026-12-30T06:22:48.000Z",
+      "timeUtcDisplay": "2026-12-30 06:22:48Z",
+      "role": "halt"
+    },
+    {
+      "block": 9761971,
+      "hash": "0x4839436a4b97c5d90c4e119e5cf2d8ac84fc71fcc0ab2b41ac27ad90984de5b5",
+      "spec": 600,
+      "timeUtc": "2026-12-20T06:28:24.000Z",
+      "timeUtcDisplay": "2026-12-20 06:28:24Z",
+      "role": "binary-search",
+      "targetSpec": 509
+    },
+    {
+      "block": 9725985,
+      "hash": "0xd9e9d1a172ff9f6d95dac70cc04cb895ffdc43d4b283765af3183bafc2b7e2f0",
+      "spec": 502,
+      "timeUtc": "2026-12-15T06:29:12.000Z",
+      "timeUtcDisplay": "2026-12-15 06:29:12Z",
+      "role": "binary-search",
+      "targetSpec": 509
+    },
+    {
+      "block": 9743978,
+      "hash": "0xdcd4e1f693ad31048140d3729ca015d93a24145187601912ce9802f57ca6d3d5",
+      "spec": 508,
+      "timeUtc": "2026-12-17T18:29:48.000Z",
+      "timeUtcDisplay": "2026-12-17 18:29:48Z",
+      "role": "binary-search",
+      "targetSpec": 509
+    },
+    {
+      "block": 9752975,
+      "hash": "0x994b6b12c7b3f2d0e36d377d310f304d756845027c15d00cf09b285e2586e0b5",
+      "spec": 600,
+      "timeUtc": "2026-12-19T00:29:12.000Z",
+      "timeUtcDisplay": "2026-12-19 00:29:12Z",
+      "role": "binary-search",
+      "targetSpec": 509
+    },
+    {
+      "block": 9748477,
+      "hash": "0x7acdbca2d732a9f6b4b41d5098b848cc231be2c9a72fc2d0ba17d861d1c5f1c5",
+      "spec": 508,
+      "timeUtc": "2026-12-18T09:29:36.001Z",
+      "timeUtcDisplay": "2026-12-18 09:29:36.001Z",
+      "role": "binary-search",
+      "targetSpec": 509
+    },
+    {
+      "block": 9750726,
+      "hash": "0xb3c24e1f80d28adc7bebad19d8aeed541510e579b33cebb9d82f01f93f3f9d6b",
+      "spec": 509,
+      "timeUtc": "2026-12-18T16:59:24.000Z",
+      "timeUtcDisplay": "2026-12-18 16:59:24Z",
+      "role": "binary-search",
+      "targetSpec": 509
+    },
+    {
+      "block": 9749602,
+      "hash": "0xed8b553c2920e5616ca93d4ca47ae8d9e05689027175572db884d0f2543b8baf",
+      "spec": 508,
+      "timeUtc": "2026-12-18T13:14:36.000Z",
+      "timeUtcDisplay": "2026-12-18 13:14:36Z",
+      "role": "binary-search",
+      "targetSpec": 509
+    },
+    {
+      "block": 9750164,
+      "hash": "0x6ff6b139234effa0793c23a510c2af638a83d36a857821e3fb00d59bee034937",
+      "spec": 508,
+      "timeUtc": "2026-12-18T15:07:00.000Z",
+      "timeUtcDisplay": "2026-12-18 15:07:00Z",
+      "role": "binary-search",
+      "targetSpec": 509
+    },
+    {
+      "block": 9750445,
+      "hash": "0xd78f5ad9596536c89cf482db64deb9a55c211ed6f15136729fce5b90aff34ec1",
+      "spec": 509,
+      "timeUtc": "2026-12-18T16:03:12.000Z",
+      "timeUtcDisplay": "2026-12-18 16:03:12Z",
+      "role": "binary-search",
+      "targetSpec": 509
+    },
+    {
+      "block": 9750305,
+      "hash": "0x8e3b01e5e6011f31df821793690ec69942cf12aec21f6ab366d55bd54dec5489",
+      "spec": 508,
+      "timeUtc": "2026-12-18T15:35:12.000Z",
+      "timeUtcDisplay": "2026-12-18 15:35:12Z",
+      "role": "binary-search",
+      "targetSpec": 509
+    },
+    {
+      "block": 9750375,
+      "hash": "0x8c912aae59ad10d4c2f963598ea7bf9247e7068bcebf3a322a65d104c3be955e",
+      "spec": 508,
+      "timeUtc": "2026-12-18T15:49:12.000Z",
+      "timeUtcDisplay": "2026-12-18 15:49:12Z",
+      "role": "binary-search",
+      "targetSpec": 509
+    },
+    {
+      "block": 9750410,
+      "hash": "0x8f1a722099df861c2238882c502b174505dd5f1ea6e15dd540029ad4367df92f",
+      "spec": 508,
+      "timeUtc": "2026-12-18T15:56:12.001Z",
+      "timeUtcDisplay": "2026-12-18 15:56:12.001Z",
+      "role": "binary-search",
+      "targetSpec": 509
+    },
+    {
+      "block": 9750428,
+      "hash": "0xf4ece363be71e4f1506c13818bf36a29413495ec5a6bfb2570782fc92c27c24f",
+      "spec": 508,
+      "timeUtc": "2026-12-18T15:59:48.000Z",
+      "timeUtcDisplay": "2026-12-18 15:59:48Z",
+      "role": "binary-search",
+      "targetSpec": 509
+    },
+    {
+      "block": 9750437,
+      "hash": "0x18a563d1261c4fdd5b184e820d3f267d3cfb573322320051183b60bd658a0f74",
+      "spec": 509,
+      "timeUtc": "2026-12-18T16:01:36.000Z",
+      "timeUtcDisplay": "2026-12-18 16:01:36Z",
+      "role": "binary-search",
+      "targetSpec": 509
+    },
+    {
+      "block": 9750433,
+      "hash": "0xbd9bc2228e256eec5071be3a1dc571fde49c36a173bfb426ed7c6421a68766bc",
+      "spec": 509,
+      "timeUtc": "2026-12-18T16:00:48.000Z",
+      "timeUtcDisplay": "2026-12-18 16:00:48Z",
+      "role": "binary-search",
+      "targetSpec": 509
+    },
+    {
+      "block": 9750431,
+      "hash": "0x307795f5182ea83d0b884614932ba419bd91c6ed27d5cb75fe0c2920ecb47052",
+      "spec": 508,
+      "timeUtc": "2026-12-18T16:00:24.000Z",
+      "timeUtcDisplay": "2026-12-18 16:00:24Z",
+      "role": "binary-search",
+      "targetSpec": 509
+    },
+    {
+      "block": 9750432,
+      "hash": "0xe37a979c0a2f34141f52a2dd21913c14ae04fc6ee7b30c90f4f12c281acf6401",
+      "spec": 508,
+      "timeUtc": "2026-12-18T16:00:36.000Z",
+      "timeUtcDisplay": "2026-12-18 16:00:36Z",
+      "role": "binary-search",
+      "targetSpec": 509
+    },
+    {
+      "block": 9750433,
+      "hash": "0xbd9bc2228e256eec5071be3a1dc571fde49c36a173bfb426ed7c6421a68766bc",
+      "spec": 509,
+      "timeUtc": "2026-12-18T16:00:48.000Z",
+      "timeUtcDisplay": "2026-12-18 16:00:48Z",
+      "role": "first-block",
+      "targetSpec": 509
+    },
+    {
+      "block": 9750432,
+      "hash": "0xe37a979c0a2f34141f52a2dd21913c14ae04fc6ee7b30c90f4f12c281acf6401",
+      "spec": 508,
+      "timeUtc": "2026-12-18T16:00:36.000Z",
+      "timeUtcDisplay": "2026-12-18 16:00:36Z",
+      "role": "previous-block",
+      "targetSpec": 509
+    },
+    {
+      "block": 9690000,
+      "hash": "0xc31076b788b40567e8e62f89c933958dd98c034eb16a393104ba0500c2d23914",
+      "spec": 499,
+      "timeUtc": "2026-12-10T06:30:12.000Z",
+      "timeUtcDisplay": "2026-12-10 06:30:12Z",
+      "role": "search-low"
+    },
+    {
+      "block": 9833943,
+      "hash": "0xedcf77820c8291136729b945be397088f0a70ce5f64501a39514fa6a9777fe49",
+      "spec": 604,
+      "timeUtc": "2026-12-30T06:22:48.000Z",
+      "timeUtcDisplay": "2026-12-30 06:22:48Z",
+      "role": "halt"
+    },
+    {
+      "block": 9761971,
+      "hash": "0x4839436a4b97c5d90c4e119e5cf2d8ac84fc71fcc0ab2b41ac27ad90984de5b5",
+      "spec": 600,
+      "timeUtc": "2026-12-20T06:28:24.000Z",
+      "timeUtcDisplay": "2026-12-20 06:28:24Z",
+      "role": "binary-search",
+      "targetSpec": 600
+    },
+    {
+      "block": 9725985,
+      "hash": "0xd9e9d1a172ff9f6d95dac70cc04cb895ffdc43d4b283765af3183bafc2b7e2f0",
+      "spec": 502,
+      "timeUtc": "2026-12-15T06:29:12.000Z",
+      "timeUtcDisplay": "2026-12-15 06:29:12Z",
+      "role": "binary-search",
+      "targetSpec": 600
+    },
+    {
+      "block": 9743978,
+      "hash": "0xdcd4e1f693ad31048140d3729ca015d93a24145187601912ce9802f57ca6d3d5",
+      "spec": 508,
+      "timeUtc": "2026-12-17T18:29:48.000Z",
+      "timeUtcDisplay": "2026-12-17 18:29:48Z",
+      "role": "binary-search",
+      "targetSpec": 600
+    },
+    {
+      "block": 9752975,
+      "hash": "0x994b6b12c7b3f2d0e36d377d310f304d756845027c15d00cf09b285e2586e0b5",
+      "spec": 600,
+      "timeUtc": "2026-12-19T00:29:12.000Z",
+      "timeUtcDisplay": "2026-12-19 00:29:12Z",
+      "role": "binary-search",
+      "targetSpec": 600
+    },
+    {
+      "block": 9748477,
+      "hash": "0x7acdbca2d732a9f6b4b41d5098b848cc231be2c9a72fc2d0ba17d861d1c5f1c5",
+      "spec": 508,
+      "timeUtc": "2026-12-18T09:29:36.001Z",
+      "timeUtcDisplay": "2026-12-18 09:29:36.001Z",
+      "role": "binary-search",
+      "targetSpec": 600
+    },
+    {
+      "block": 9750726,
+      "hash": "0xb3c24e1f80d28adc7bebad19d8aeed541510e579b33cebb9d82f01f93f3f9d6b",
+      "spec": 509,
+      "timeUtc": "2026-12-18T16:59:24.000Z",
+      "timeUtcDisplay": "2026-12-18 16:59:24Z",
+      "role": "binary-search",
+      "targetSpec": 600
+    },
+    {
+      "block": 9751851,
+      "hash": "0xeffab9b860d1835eaf7678768349835e69cf36f0c23463677c807606601781a0",
+      "spec": 600,
+      "timeUtc": "2026-12-18T20:44:24.001Z",
+      "timeUtcDisplay": "2026-12-18 20:44:24.001Z",
+      "role": "binary-search",
+      "targetSpec": 600
+    },
+    {
+      "block": 9751289,
+      "hash": "0x4d311b5f47c6ac1d5000418af190b315c01df34ae881b1c2f843f9fd568006f7",
+      "spec": 509,
+      "timeUtc": "2026-12-18T18:52:00.000Z",
+      "timeUtcDisplay": "2026-12-18 18:52:00Z",
+      "role": "binary-search",
+      "targetSpec": 600
+    },
+    {
+      "block": 9751570,
+      "hash": "0xfd83797556e68254f334380a351ee6560fc58e46c165d5f816b29701620c7ba9",
+      "spec": 509,
+      "timeUtc": "2026-12-18T19:48:12.000Z",
+      "timeUtcDisplay": "2026-12-18 19:48:12Z",
+      "role": "binary-search",
+      "targetSpec": 600
+    },
+    {
+      "block": 9751711,
+      "hash": "0xfaf43c85f699a018d62e351b1a59f83a1531ffe1ca6ee9e6ef71238d298c013f",
+      "spec": 509,
+      "timeUtc": "2026-12-18T20:16:24.000Z",
+      "timeUtcDisplay": "2026-12-18 20:16:24Z",
+      "role": "binary-search",
+      "targetSpec": 600
+    },
+    {
+      "block": 9751781,
+      "hash": "0x642da2054f0bb9707bca0e356eda461a2d2560934e4b17d54a31999acbf57497",
+      "spec": 509,
+      "timeUtc": "2026-12-18T20:30:24.000Z",
+      "timeUtcDisplay": "2026-12-18 20:30:24Z",
+      "role": "binary-search",
+      "targetSpec": 600
+    },
+    {
+      "block": 9751816,
+      "hash": "0xc423993a92e28465f09a7a9e55aa418d2e82aa53446259fea32a35c2b2fe37bb",
+      "spec": 600,
+      "timeUtc": "2026-12-18T20:37:24.000Z",
+      "timeUtcDisplay": "2026-12-18 20:37:24Z",
+      "role": "binary-search",
+      "targetSpec": 600
+    },
+    {
+      "block": 9751799,
+      "hash": "0xc403d50e87f5508c2f41deae2e740b9109beea4a7976427994403dd5d485f644",
+      "spec": 509,
+      "timeUtc": "2026-12-18T20:34:00.000Z",
+      "timeUtcDisplay": "2026-12-18 20:34:00Z",
+      "role": "binary-search",
+      "targetSpec": 600
+    },
+    {
+      "block": 9751808,
+      "hash": "0x3bfd58e17a7543dd9533ee16726edb613cb01effd8d9a03e489aadaabf07e608",
+      "spec": 509,
+      "timeUtc": "2026-12-18T20:35:48.000Z",
+      "timeUtcDisplay": "2026-12-18 20:35:48Z",
+      "role": "binary-search",
+      "targetSpec": 600
+    },
+    {
+      "block": 9751812,
+      "hash": "0xc987091883d8c0ef9606783158628faaeab81ebefda92deb59c186415087b6b5",
+      "spec": 600,
+      "timeUtc": "2026-12-18T20:36:36.000Z",
+      "timeUtcDisplay": "2026-12-18 20:36:36Z",
+      "role": "binary-search",
+      "targetSpec": 600
+    },
+    {
+      "block": 9751810,
+      "hash": "0xe5c8aebf75d59caebac3958e006d9549dd8f14570848915bfe9fa6c3c2f416e7",
+      "spec": 509,
+      "timeUtc": "2026-12-18T20:36:12.000Z",
+      "timeUtcDisplay": "2026-12-18 20:36:12Z",
+      "role": "binary-search",
+      "targetSpec": 600
+    },
+    {
+      "block": 9751811,
+      "hash": "0xd5a8e7ee8f1bd61034dd620853264f7f31956a2426a110566839b63b52ebc5e4",
+      "spec": 600,
+      "timeUtc": "2026-12-18T20:36:24.000Z",
+      "timeUtcDisplay": "2026-12-18 20:36:24Z",
+      "role": "binary-search",
+      "targetSpec": 600
+    },
+    {
+      "block": 9751811,
+      "hash": "0xd5a8e7ee8f1bd61034dd620853264f7f31956a2426a110566839b63b52ebc5e4",
+      "spec": 600,
+      "timeUtc": "2026-12-18T20:36:24.000Z",
+      "timeUtcDisplay": "2026-12-18 20:36:24Z",
+      "role": "first-block",
+      "targetSpec": 600
+    },
+    {
+      "block": 9751810,
+      "hash": "0xe5c8aebf75d59caebac3958e006d9549dd8f14570848915bfe9fa6c3c2f416e7",
+      "spec": 509,
+      "timeUtc": "2026-12-18T20:36:12.000Z",
+      "timeUtcDisplay": "2026-12-18 20:36:12Z",
+      "role": "previous-block",
+      "targetSpec": 600
+    },
+    {
+      "block": 9690000,
+      "hash": "0xc31076b788b40567e8e62f89c933958dd98c034eb16a393104ba0500c2d23914",
+      "spec": 499,
+      "timeUtc": "2026-12-10T06:30:12.000Z",
+      "timeUtcDisplay": "2026-12-10 06:30:12Z",
+      "role": "search-low"
+    },
+    {
+      "block": 9833943,
+      "hash": "0xedcf77820c8291136729b945be397088f0a70ce5f64501a39514fa6a9777fe49",
+      "spec": 604,
+      "timeUtc": "2026-12-30T06:22:48.000Z",
+      "timeUtcDisplay": "2026-12-30 06:22:48Z",
+      "role": "halt"
+    },
+    {
+      "block": 9761971,
+      "hash": "0x4839436a4b97c5d90c4e119e5cf2d8ac84fc71fcc0ab2b41ac27ad90984de5b5",
+      "spec": 600,
+      "timeUtc": "2026-12-20T06:28:24.000Z",
+      "timeUtcDisplay": "2026-12-20 06:28:24Z",
+      "role": "binary-search",
+      "targetSpec": 601
+    },
+    {
+      "block": 9797957,
+      "hash": "0xb6788ad57c33ad232a55f81936a29b48092ba51a6399d78d3595748e597615c6",
+      "spec": 602,
+      "timeUtc": "2026-12-25T06:25:36.001Z",
+      "timeUtcDisplay": "2026-12-25 06:25:36.001Z",
+      "role": "binary-search",
+      "targetSpec": 601
+    },
+    {
+      "block": 9779964,
+      "hash": "0x65281e80321671e0e4d594031d09505cb14690a9054bae828440f584c88e6242",
+      "spec": 601,
+      "timeUtc": "2026-12-22T18:27:00.000Z",
+      "timeUtcDisplay": "2026-12-22 18:27:00Z",
+      "role": "binary-search",
+      "targetSpec": 601
+    },
+    {
+      "block": 9770968,
+      "hash": "0xe5273755d97c74ecd1921bf8932b96a2c5e8abc318a52c22869ca2e52aa4074c",
+      "spec": 600,
+      "timeUtc": "2026-12-21T12:27:48.000Z",
+      "timeUtcDisplay": "2026-12-21 12:27:48Z",
+      "role": "binary-search",
+      "targetSpec": 601
+    },
+    {
+      "block": 9775466,
+      "hash": "0xf148466d5fbe5357822694d3f46266099d42728df7e4004a599f12fcd0fe0f3c",
+      "spec": 601,
+      "timeUtc": "2026-12-22T03:27:24.000Z",
+      "timeUtcDisplay": "2026-12-22 03:27:24Z",
+      "role": "binary-search",
+      "targetSpec": 601
+    },
+    {
+      "block": 9773217,
+      "hash": "0x5cf60d079d69d831ab7475c009d1e9c798c0b61068e2c97e77d0ea83a177f7cb",
+      "spec": 600,
+      "timeUtc": "2026-12-21T19:57:36.000Z",
+      "timeUtcDisplay": "2026-12-21 19:57:36Z",
+      "role": "binary-search",
+      "targetSpec": 601
+    },
+    {
+      "block": 9774342,
+      "hash": "0x1483cef5e081c60f210e3c4ea2684209c2305c8995ac36a2d22e054fcd5cea4e",
+      "spec": 601,
+      "timeUtc": "2026-12-21T23:42:36.000Z",
+      "timeUtcDisplay": "2026-12-21 23:42:36Z",
+      "role": "binary-search",
+      "targetSpec": 601
+    },
+    {
+      "block": 9773780,
+      "hash": "0x0e2b58f30f55d49fd8d5b9847708723c2cf867dbe081541f94f5e5ed7b5cbfc4",
+      "spec": 600,
+      "timeUtc": "2026-12-21T21:50:12.000Z",
+      "timeUtcDisplay": "2026-12-21 21:50:12Z",
+      "role": "binary-search",
+      "targetSpec": 601
+    },
+    {
+      "block": 9774061,
+      "hash": "0x9f915e577a00e7d460093222386d4535116f4168e7fa17164ce5676bac2d7334",
+      "spec": 601,
+      "timeUtc": "2026-12-21T22:46:24.000Z",
+      "timeUtcDisplay": "2026-12-21 22:46:24Z",
+      "role": "binary-search",
+      "targetSpec": 601
+    },
+    {
+      "block": 9773921,
+      "hash": "0x43a6a4e298d603475dc138e48fc77d7aa18801d3aac050c6e7b3469b38e9ed41",
+      "spec": 601,
+      "timeUtc": "2026-12-21T22:18:24.000Z",
+      "timeUtcDisplay": "2026-12-21 22:18:24Z",
+      "role": "binary-search",
+      "targetSpec": 601
+    },
+    {
+      "block": 9773851,
+      "hash": "0x7b797254944f5f9e0c0bc0ec6ecc16bd1b79d7c6ce3ec1bee31419253224575c",
+      "spec": 600,
+      "timeUtc": "2026-12-21T22:04:24.000Z",
+      "timeUtcDisplay": "2026-12-21 22:04:24Z",
+      "role": "binary-search",
+      "targetSpec": 601
+    },
+    {
+      "block": 9773886,
+      "hash": "0xa8aaf08db2479742e2a0a211c58103da75d38184fc6c9d713a3cc5ce601853eb",
+      "spec": 600,
+      "timeUtc": "2026-12-21T22:11:24.000Z",
+      "timeUtcDisplay": "2026-12-21 22:11:24Z",
+      "role": "binary-search",
+      "targetSpec": 601
+    },
+    {
+      "block": 9773904,
+      "hash": "0x476a58c767bc3b1a3516624128c8a2b39ffbfef028dadf2295e5113ed83e596f",
+      "spec": 601,
+      "timeUtc": "2026-12-21T22:15:00.000Z",
+      "timeUtcDisplay": "2026-12-21 22:15:00Z",
+      "role": "binary-search",
+      "targetSpec": 601
+    },
+    {
+      "block": 9773895,
+      "hash": "0x68d971265117df46ecf972624a9c4a42795c7f9cf1e8589e63adbba86a5de215",
+      "spec": 601,
+      "timeUtc": "2026-12-21T22:13:12.000Z",
+      "timeUtcDisplay": "2026-12-21 22:13:12Z",
+      "role": "binary-search",
+      "targetSpec": 601
+    },
+    {
+      "block": 9773891,
+      "hash": "0x094cfa52c4a0d89b9b9bc07f960377d760b8ed93af6480ba610d63b842a15d58",
+      "spec": 600,
+      "timeUtc": "2026-12-21T22:12:24.000Z",
+      "timeUtcDisplay": "2026-12-21 22:12:24Z",
+      "role": "binary-search",
+      "targetSpec": 601
+    },
+    {
+      "block": 9773893,
+      "hash": "0x0350123ddd02c3d745d148dc1c9b27d01d58f5e79d4f3c54fb7793bbf2400f0d",
+      "spec": 601,
+      "timeUtc": "2026-12-21T22:12:48.000Z",
+      "timeUtcDisplay": "2026-12-21 22:12:48Z",
+      "role": "binary-search",
+      "targetSpec": 601
+    },
+    {
+      "block": 9773892,
+      "hash": "0xf78506bf69c0de7749b59c01dc1a5fde400c9220701cf9ae176bab178b552b89",
+      "spec": 601,
+      "timeUtc": "2026-12-21T22:12:36.000Z",
+      "timeUtcDisplay": "2026-12-21 22:12:36Z",
+      "role": "binary-search",
+      "targetSpec": 601
+    },
+    {
+      "block": 9773892,
+      "hash": "0xf78506bf69c0de7749b59c01dc1a5fde400c9220701cf9ae176bab178b552b89",
+      "spec": 601,
+      "timeUtc": "2026-12-21T22:12:36.000Z",
+      "timeUtcDisplay": "2026-12-21 22:12:36Z",
+      "role": "first-block",
+      "targetSpec": 601
+    },
+    {
+      "block": 9773891,
+      "hash": "0x094cfa52c4a0d89b9b9bc07f960377d760b8ed93af6480ba610d63b842a15d58",
+      "spec": 600,
+      "timeUtc": "2026-12-21T22:12:24.000Z",
+      "timeUtcDisplay": "2026-12-21 22:12:24Z",
+      "role": "previous-block",
+      "targetSpec": 601
+    },
+    {
+      "block": 9690000,
+      "hash": "0xc31076b788b40567e8e62f89c933958dd98c034eb16a393104ba0500c2d23914",
+      "spec": 499,
+      "timeUtc": "2026-12-10T06:30:12.000Z",
+      "timeUtcDisplay": "2026-12-10 06:30:12Z",
+      "role": "search-low"
+    },
+    {
+      "block": 9833943,
+      "hash": "0xedcf77820c8291136729b945be397088f0a70ce5f64501a39514fa6a9777fe49",
+      "spec": 604,
+      "timeUtc": "2026-12-30T06:22:48.000Z",
+      "timeUtcDisplay": "2026-12-30 06:22:48Z",
+      "role": "halt"
+    },
+    {
+      "block": 9761971,
+      "hash": "0x4839436a4b97c5d90c4e119e5cf2d8ac84fc71fcc0ab2b41ac27ad90984de5b5",
+      "spec": 600,
+      "timeUtc": "2026-12-20T06:28:24.000Z",
+      "timeUtcDisplay": "2026-12-20 06:28:24Z",
+      "role": "binary-search",
+      "targetSpec": 602
+    },
+    {
+      "block": 9797957,
+      "hash": "0xb6788ad57c33ad232a55f81936a29b48092ba51a6399d78d3595748e597615c6",
+      "spec": 602,
+      "timeUtc": "2026-12-25T06:25:36.001Z",
+      "timeUtcDisplay": "2026-12-25 06:25:36.001Z",
+      "role": "binary-search",
+      "targetSpec": 602
+    },
+    {
+      "block": 9779964,
+      "hash": "0x65281e80321671e0e4d594031d09505cb14690a9054bae828440f584c88e6242",
+      "spec": 601,
+      "timeUtc": "2026-12-22T18:27:00.000Z",
+      "timeUtcDisplay": "2026-12-22 18:27:00Z",
+      "role": "binary-search",
+      "targetSpec": 602
+    },
+    {
+      "block": 9788961,
+      "hash": "0xab66cb295babfdf897f3f60da4077dfa5bf94580bb95d23dbf559fecb7b83221",
+      "spec": 602,
+      "timeUtc": "2026-12-24T00:26:24.000Z",
+      "timeUtcDisplay": "2026-12-24 00:26:24Z",
+      "role": "binary-search",
+      "targetSpec": 602
+    },
+    {
+      "block": 9784463,
+      "hash": "0xa3cc304358d3daaed693ba511b27714acbd2fbe448c399cffee68d8fceb2e42d",
+      "spec": 602,
+      "timeUtc": "2026-12-23T09:26:48.000Z",
+      "timeUtcDisplay": "2026-12-23 09:26:48Z",
+      "role": "binary-search",
+      "targetSpec": 602
+    },
+    {
+      "block": 9782214,
+      "hash": "0xcaf3f243902ee10ee5c8550665c8679c158f524920b9af32c94684cf73ca24f3",
+      "spec": 602,
+      "timeUtc": "2026-12-23T01:57:00.000Z",
+      "timeUtcDisplay": "2026-12-23 01:57:00Z",
+      "role": "binary-search",
+      "targetSpec": 602
+    },
+    {
+      "block": 9781089,
+      "hash": "0xa63f354c685922e79a4bc1c3130e747c560b10d6f835aa1487b0e25bb46d6391",
+      "spec": 601,
+      "timeUtc": "2026-12-22T22:12:00.000Z",
+      "timeUtcDisplay": "2026-12-22 22:12:00Z",
+      "role": "binary-search",
+      "targetSpec": 602
+    },
+    {
+      "block": 9781652,
+      "hash": "0xea475191f3382c9971099218e2e80f67bfff510d2296a7cb3cdc085dcfdb2885",
+      "spec": 602,
+      "timeUtc": "2026-12-23T00:04:36.000Z",
+      "timeUtcDisplay": "2026-12-23 00:04:36Z",
+      "role": "binary-search",
+      "targetSpec": 602
+    },
+    {
+      "block": 9781371,
+      "hash": "0x6c96d36f1f22664c9dbc74988bdf943b83ee5074be976cb1487e56fc2fba68e5",
+      "spec": 602,
+      "timeUtc": "2026-12-22T23:08:24.000Z",
+      "timeUtcDisplay": "2026-12-22 23:08:24Z",
+      "role": "binary-search",
+      "targetSpec": 602
+    },
+    {
+      "block": 9781230,
+      "hash": "0x008fe33b402ed5bfa869276707c6fd56eea2ef3f31f037c3805590516a142480",
+      "spec": 602,
+      "timeUtc": "2026-12-22T22:40:12.000Z",
+      "timeUtcDisplay": "2026-12-22 22:40:12Z",
+      "role": "binary-search",
+      "targetSpec": 602
+    },
+    {
+      "block": 9781160,
+      "hash": "0xbfdf7eeff0629cc1083d8d1c85857c4a1dc0ed62dc98f9e6b0a243e6ede46e49",
+      "spec": 602,
+      "timeUtc": "2026-12-22T22:26:12.000Z",
+      "timeUtcDisplay": "2026-12-22 22:26:12Z",
+      "role": "binary-search",
+      "targetSpec": 602
+    },
+    {
+      "block": 9781125,
+      "hash": "0x4ea53520c172d96a704b8e57d54fac08fffb39dca277ee090f7403e89acb7d53",
+      "spec": 601,
+      "timeUtc": "2026-12-22T22:19:12.000Z",
+      "timeUtcDisplay": "2026-12-22 22:19:12Z",
+      "role": "binary-search",
+      "targetSpec": 602
+    },
+    {
+      "block": 9781143,
+      "hash": "0x70ed67b1114e06eef1cf0f96bd86dac57be401743ad1c8dda9c0e88c03609393",
+      "spec": 601,
+      "timeUtc": "2026-12-22T22:22:48.000Z",
+      "timeUtcDisplay": "2026-12-22 22:22:48Z",
+      "role": "binary-search",
+      "targetSpec": 602
+    },
+    {
+      "block": 9781152,
+      "hash": "0x88067afae8e6c822f696a96ea0007dc49b17c40e7618c10201d2917504734c74",
+      "spec": 602,
+      "timeUtc": "2026-12-22T22:24:36.000Z",
+      "timeUtcDisplay": "2026-12-22 22:24:36Z",
+      "role": "binary-search",
+      "targetSpec": 602
+    },
+    {
+      "block": 9781148,
+      "hash": "0x8855095e157450a27b4774631e6eedae9c5df68eb6824c5a9840c2338f13793a",
+      "spec": 602,
+      "timeUtc": "2026-12-22T22:23:48.000Z",
+      "timeUtcDisplay": "2026-12-22 22:23:48Z",
+      "role": "binary-search",
+      "targetSpec": 602
+    },
+    {
+      "block": 9781146,
+      "hash": "0x4bca83cdcd2db6f2dd940909bb271c2a14add42cc875e2977d505412bcf0c7e4",
+      "spec": 602,
+      "timeUtc": "2026-12-22T22:23:24.000Z",
+      "timeUtcDisplay": "2026-12-22 22:23:24Z",
+      "role": "binary-search",
+      "targetSpec": 602
+    },
+    {
+      "block": 9781145,
+      "hash": "0xc0e5c6a92b38045e753ff556065b93a695b552cd466f58569d59339e7297f7c4",
+      "spec": 602,
+      "timeUtc": "2026-12-22T22:23:12.000Z",
+      "timeUtcDisplay": "2026-12-22 22:23:12Z",
+      "role": "binary-search",
+      "targetSpec": 602
+    },
+    {
+      "block": 9781144,
+      "hash": "0x0c31d458f86debfcea5130b3c81b5b6a863f267d5a4c63c16ae4ec724c8d5ad3",
+      "spec": 602,
+      "timeUtc": "2026-12-22T22:23:00.000Z",
+      "timeUtcDisplay": "2026-12-22 22:23:00Z",
+      "role": "binary-search",
+      "targetSpec": 602
+    },
+    {
+      "block": 9781144,
+      "hash": "0x0c31d458f86debfcea5130b3c81b5b6a863f267d5a4c63c16ae4ec724c8d5ad3",
+      "spec": 602,
+      "timeUtc": "2026-12-22T22:23:00.000Z",
+      "timeUtcDisplay": "2026-12-22 22:23:00Z",
+      "role": "first-block",
+      "targetSpec": 602
+    },
+    {
+      "block": 9781143,
+      "hash": "0x70ed67b1114e06eef1cf0f96bd86dac57be401743ad1c8dda9c0e88c03609393",
+      "spec": 601,
+      "timeUtc": "2026-12-22T22:22:48.000Z",
+      "timeUtcDisplay": "2026-12-22 22:22:48Z",
+      "role": "previous-block",
+      "targetSpec": 602
+    },
+    {
+      "block": 9690000,
+      "hash": "0xc31076b788b40567e8e62f89c933958dd98c034eb16a393104ba0500c2d23914",
+      "spec": 499,
+      "timeUtc": "2026-12-10T06:30:12.000Z",
+      "timeUtcDisplay": "2026-12-10 06:30:12Z",
+      "role": "search-low"
+    },
+    {
+      "block": 9833943,
+      "hash": "0xedcf77820c8291136729b945be397088f0a70ce5f64501a39514fa6a9777fe49",
+      "spec": 604,
+      "timeUtc": "2026-12-30T06:22:48.000Z",
+      "timeUtcDisplay": "2026-12-30 06:22:48Z",
+      "role": "halt"
+    },
+    {
+      "block": 9761971,
+      "hash": "0x4839436a4b97c5d90c4e119e5cf2d8ac84fc71fcc0ab2b41ac27ad90984de5b5",
+      "spec": 600,
+      "timeUtc": "2026-12-20T06:28:24.000Z",
+      "timeUtcDisplay": "2026-12-20 06:28:24Z",
+      "role": "binary-search",
+      "targetSpec": 603
+    },
+    {
+      "block": 9797957,
+      "hash": "0xb6788ad57c33ad232a55f81936a29b48092ba51a6399d78d3595748e597615c6",
+      "spec": 602,
+      "timeUtc": "2026-12-25T06:25:36.001Z",
+      "timeUtcDisplay": "2026-12-25 06:25:36.001Z",
+      "role": "binary-search",
+      "targetSpec": 603
+    },
+    {
+      "block": 9815950,
+      "hash": "0xffea3880d94f3872027683e56bc3771e8afe7acfc771f71824beae0596b6089e",
+      "spec": 602,
+      "timeUtc": "2026-12-27T18:24:12.000Z",
+      "timeUtcDisplay": "2026-12-27 18:24:12Z",
+      "role": "binary-search",
+      "targetSpec": 603
+    },
+    {
+      "block": 9824947,
+      "hash": "0x48ba09fea95176d0d03fe31b5f441723da6dbd26ea7c0a8460e2e432ba951a61",
+      "spec": 603,
+      "timeUtc": "2026-12-29T00:23:36.001Z",
+      "timeUtcDisplay": "2026-12-29 00:23:36.001Z",
+      "role": "binary-search",
+      "targetSpec": 603
+    },
+    {
+      "block": 9820449,
+      "hash": "0x885cde1095c3e86b4189312e34690c0ff323991d050b879029c5a849d9663e71",
+      "spec": 603,
+      "timeUtc": "2026-12-28T09:24:00.000Z",
+      "timeUtcDisplay": "2026-12-28 09:24:00Z",
+      "role": "binary-search",
+      "targetSpec": 603
+    },
+    {
+      "block": 9818200,
+      "hash": "0x09294cbd4e3762c8128d40968a5a7ddc1946f684eca6c6fad649bc1391402944",
+      "spec": 603,
+      "timeUtc": "2026-12-28T01:54:12.000Z",
+      "timeUtcDisplay": "2026-12-28 01:54:12Z",
+      "role": "binary-search",
+      "targetSpec": 603
+    },
+    {
+      "block": 9817075,
+      "hash": "0x929e753f1e5fe58332564a1e21dad4fac92b673b1e1823c1bac08381c7859daf",
+      "spec": 603,
+      "timeUtc": "2026-12-27T22:09:12.001Z",
+      "timeUtcDisplay": "2026-12-27 22:09:12.001Z",
+      "role": "binary-search",
+      "targetSpec": 603
+    },
+    {
+      "block": 9816513,
+      "hash": "0x7ea0e97aa3edf6e0f4fba99ad6dcb2960e67bf7bd52dd32c604a645fa541265b",
+      "spec": 603,
+      "timeUtc": "2026-12-27T20:16:48.001Z",
+      "timeUtcDisplay": "2026-12-27 20:16:48.001Z",
+      "role": "binary-search",
+      "targetSpec": 603
+    },
+    {
+      "block": 9816232,
+      "hash": "0xb841004a54eaa32e37de5bd6130b6da63cc8f3caca2bbddedf804203c8380a42",
+      "spec": 602,
+      "timeUtc": "2026-12-27T19:20:36.000Z",
+      "timeUtcDisplay": "2026-12-27 19:20:36Z",
+      "role": "binary-search",
+      "targetSpec": 603
+    },
+    {
+      "block": 9816373,
+      "hash": "0x9dad7bc7197b195b695b8c53292af076facae5579c22653ff256d5469a4f4ae6",
+      "spec": 602,
+      "timeUtc": "2026-12-27T19:48:48.000Z",
+      "timeUtcDisplay": "2026-12-27 19:48:48Z",
+      "role": "binary-search",
+      "targetSpec": 603
+    },
+    {
+      "block": 9816443,
+      "hash": "0x228d26a423e75a346256c27af724455f3ab1fcb5bcd48392d37d8a6b4d3dfa68",
+      "spec": 603,
+      "timeUtc": "2026-12-27T20:02:48.001Z",
+      "timeUtcDisplay": "2026-12-27 20:02:48.001Z",
+      "role": "binary-search",
+      "targetSpec": 603
+    },
+    {
+      "block": 9816408,
+      "hash": "0x0b9859c212f9753a6f8d03accd23d85d4027c1d8a1a080f12c9c26f396548dea",
+      "spec": 602,
+      "timeUtc": "2026-12-27T19:55:48.000Z",
+      "timeUtcDisplay": "2026-12-27 19:55:48Z",
+      "role": "binary-search",
+      "targetSpec": 603
+    },
+    {
+      "block": 9816426,
+      "hash": "0x5affe1d8a0751e2ab24749dadf87f9058c42753d3764ce54e8da6edb9003c21c",
+      "spec": 602,
+      "timeUtc": "2026-12-27T19:59:24.000Z",
+      "timeUtcDisplay": "2026-12-27 19:59:24Z",
+      "role": "binary-search",
+      "targetSpec": 603
+    },
+    {
+      "block": 9816435,
+      "hash": "0xbd4c915d1d3939da4d23548b88ab9e9b2fda3124b64caa81a8f79f6c14a1e4dc",
+      "spec": 603,
+      "timeUtc": "2026-12-27T20:01:12.000Z",
+      "timeUtcDisplay": "2026-12-27 20:01:12Z",
+      "role": "binary-search",
+      "targetSpec": 603
+    },
+    {
+      "block": 9816431,
+      "hash": "0xa356c734284dc6b7e59de64210f27db4ab97ffc2ccfe7f6f162f2d3169afc4ba",
+      "spec": 602,
+      "timeUtc": "2026-12-27T20:00:24.000Z",
+      "timeUtcDisplay": "2026-12-27 20:00:24Z",
+      "role": "binary-search",
+      "targetSpec": 603
+    },
+    {
+      "block": 9816433,
+      "hash": "0x55ae431c8277b54886b2d8abc24adfbdccc50052e77f4f9991697bef43b7d80f",
+      "spec": 603,
+      "timeUtc": "2026-12-27T20:00:48.000Z",
+      "timeUtcDisplay": "2026-12-27 20:00:48Z",
+      "role": "binary-search",
+      "targetSpec": 603
+    },
+    {
+      "block": 9816432,
+      "hash": "0xad5320baefa7d6a5c1b2373fcb7a2dcab086eadf5fe5facf6efa276db7c37aca",
+      "spec": 603,
+      "timeUtc": "2026-12-27T20:00:36.000Z",
+      "timeUtcDisplay": "2026-12-27 20:00:36Z",
+      "role": "binary-search",
+      "targetSpec": 603
+    },
+    {
+      "block": 9816432,
+      "hash": "0xad5320baefa7d6a5c1b2373fcb7a2dcab086eadf5fe5facf6efa276db7c37aca",
+      "spec": 603,
+      "timeUtc": "2026-12-27T20:00:36.000Z",
+      "timeUtcDisplay": "2026-12-27 20:00:36Z",
+      "role": "first-block",
+      "targetSpec": 603
+    },
+    {
+      "block": 9816431,
+      "hash": "0xa356c734284dc6b7e59de64210f27db4ab97ffc2ccfe7f6f162f2d3169afc4ba",
+      "spec": 602,
+      "timeUtc": "2026-12-27T20:00:24.000Z",
+      "timeUtcDisplay": "2026-12-27 20:00:24Z",
+      "role": "previous-block",
+      "targetSpec": 603
+    },
+    {
+      "block": 9690000,
+      "hash": "0xc31076b788b40567e8e62f89c933958dd98c034eb16a393104ba0500c2d23914",
+      "spec": 499,
+      "timeUtc": "2026-12-10T06:30:12.000Z",
+      "timeUtcDisplay": "2026-12-10 06:30:12Z",
+      "role": "search-low"
+    },
+    {
+      "block": 9833943,
+      "hash": "0xedcf77820c8291136729b945be397088f0a70ce5f64501a39514fa6a9777fe49",
+      "spec": 604,
+      "timeUtc": "2026-12-30T06:22:48.000Z",
+      "timeUtcDisplay": "2026-12-30 06:22:48Z",
+      "role": "halt"
+    },
+    {
+      "block": 9761971,
+      "hash": "0x4839436a4b97c5d90c4e119e5cf2d8ac84fc71fcc0ab2b41ac27ad90984de5b5",
+      "spec": 600,
+      "timeUtc": "2026-12-20T06:28:24.000Z",
+      "timeUtcDisplay": "2026-12-20 06:28:24Z",
+      "role": "binary-search",
+      "targetSpec": 604
+    },
+    {
+      "block": 9797957,
+      "hash": "0xb6788ad57c33ad232a55f81936a29b48092ba51a6399d78d3595748e597615c6",
+      "spec": 602,
+      "timeUtc": "2026-12-25T06:25:36.001Z",
+      "timeUtcDisplay": "2026-12-25 06:25:36.001Z",
+      "role": "binary-search",
+      "targetSpec": 604
+    },
+    {
+      "block": 9815950,
+      "hash": "0xffea3880d94f3872027683e56bc3771e8afe7acfc771f71824beae0596b6089e",
+      "spec": 602,
+      "timeUtc": "2026-12-27T18:24:12.000Z",
+      "timeUtcDisplay": "2026-12-27 18:24:12Z",
+      "role": "binary-search",
+      "targetSpec": 604
+    },
+    {
+      "block": 9824947,
+      "hash": "0x48ba09fea95176d0d03fe31b5f441723da6dbd26ea7c0a8460e2e432ba951a61",
+      "spec": 603,
+      "timeUtc": "2026-12-29T00:23:36.001Z",
+      "timeUtcDisplay": "2026-12-29 00:23:36.001Z",
+      "role": "binary-search",
+      "targetSpec": 604
+    },
+    {
+      "block": 9829445,
+      "hash": "0x07745c6f1389a8075852e6781088a0fb62458bc7bb271a756873b058728638ab",
+      "spec": 603,
+      "timeUtc": "2026-12-29T15:23:12.000Z",
+      "timeUtcDisplay": "2026-12-29 15:23:12Z",
+      "role": "binary-search",
+      "targetSpec": 604
+    },
+    {
+      "block": 9831694,
+      "hash": "0x66c17031f04e1db58aaaf2fc1088e8d408be7cd4c86022d887646e3847c5f4c5",
+      "spec": 604,
+      "timeUtc": "2026-12-29T22:53:00.000Z",
+      "timeUtcDisplay": "2026-12-29 22:53:00Z",
+      "role": "binary-search",
+      "targetSpec": 604
+    },
+    {
+      "block": 9830570,
+      "hash": "0x03581e4153b706e5b3e996f24413d6d18a99266df0224a4b19e6ecce092bd226",
+      "spec": 604,
+      "timeUtc": "2026-12-29T19:08:12.001Z",
+      "timeUtcDisplay": "2026-12-29 19:08:12.001Z",
+      "role": "binary-search",
+      "targetSpec": 604
+    },
+    {
+      "block": 9830008,
+      "hash": "0x46f07e16607bebf379a61b47870ad7355f8215a4a972475b690ebbf525bd13bb",
+      "spec": 603,
+      "timeUtc": "2026-12-29T17:15:48.000Z",
+      "timeUtcDisplay": "2026-12-29 17:15:48Z",
+      "role": "binary-search",
+      "targetSpec": 604
+    },
+    {
+      "block": 9830289,
+      "hash": "0xa9347c5c8c49b1d4f391843d7a56e71e440a57542a5f6b47eedd098f51896143",
+      "spec": 603,
+      "timeUtc": "2026-12-29T18:12:00.000Z",
+      "timeUtcDisplay": "2026-12-29 18:12:00Z",
+      "role": "binary-search",
+      "targetSpec": 604
+    },
+    {
+      "block": 9830430,
+      "hash": "0xc1c77ef3058c8632ddcc9c2b000c8812caabea49073d781a56d1c4778d2948c2",
+      "spec": 603,
+      "timeUtc": "2026-12-29T18:40:12.000Z",
+      "timeUtcDisplay": "2026-12-29 18:40:12Z",
+      "role": "binary-search",
+      "targetSpec": 604
+    },
+    {
+      "block": 9830500,
+      "hash": "0xe719f85c236bd58ebc9386ee88413a0776116d0198514cd7653f0ba77d751d0e",
+      "spec": 603,
+      "timeUtc": "2026-12-29T18:54:12.000Z",
+      "timeUtcDisplay": "2026-12-29 18:54:12Z",
+      "role": "binary-search",
+      "targetSpec": 604
+    },
+    {
+      "block": 9830535,
+      "hash": "0xacda1ca00cc5eeea645dc1c628cf2a5c7d00b051751fae7f9d5d48a7efb781ca",
+      "spec": 604,
+      "timeUtc": "2026-12-29T19:01:12.000Z",
+      "timeUtcDisplay": "2026-12-29 19:01:12Z",
+      "role": "binary-search",
+      "targetSpec": 604
+    },
+    {
+      "block": 9830518,
+      "hash": "0x700e14254dfbe166a1eea48e709bdfc37a897f4b08626b44f00f15a69ed0f2c2",
+      "spec": 603,
+      "timeUtc": "2026-12-29T18:57:48.000Z",
+      "timeUtcDisplay": "2026-12-29 18:57:48Z",
+      "role": "binary-search",
+      "targetSpec": 604
+    },
+    {
+      "block": 9830527,
+      "hash": "0x4cffffae6f65c83f0faa62ef24c1193990b15e43cd321c7e6cc57299b8add4d2",
+      "spec": 604,
+      "timeUtc": "2026-12-29T18:59:36.000Z",
+      "timeUtcDisplay": "2026-12-29 18:59:36Z",
+      "role": "binary-search",
+      "targetSpec": 604
+    },
+    {
+      "block": 9830523,
+      "hash": "0x6666443dd2c837b1205cbdf6170675f9becb318309344625dd9a7d96ea4f6e3c",
+      "spec": 603,
+      "timeUtc": "2026-12-29T18:58:48.000Z",
+      "timeUtcDisplay": "2026-12-29 18:58:48Z",
+      "role": "binary-search",
+      "targetSpec": 604
+    },
+    {
+      "block": 9830525,
+      "hash": "0xcb711667de5cbc0cd4d0a6a6c37fed06e16e72cdf53c69ffc498ee5dfeef5985",
+      "spec": 603,
+      "timeUtc": "2026-12-29T18:59:12.000Z",
+      "timeUtcDisplay": "2026-12-29 18:59:12Z",
+      "role": "binary-search",
+      "targetSpec": 604
+    },
+    {
+      "block": 9830526,
+      "hash": "0x06e70a967e822a52c51d7295a1feec81ff43f998dbfc97e9d69fbfff789a41b4",
+      "spec": 603,
+      "timeUtc": "2026-12-29T18:59:24.000Z",
+      "timeUtcDisplay": "2026-12-29 18:59:24Z",
+      "role": "binary-search",
+      "targetSpec": 604
+    },
+    {
+      "block": 9830527,
+      "hash": "0x4cffffae6f65c83f0faa62ef24c1193990b15e43cd321c7e6cc57299b8add4d2",
+      "spec": 604,
+      "timeUtc": "2026-12-29T18:59:36.000Z",
+      "timeUtcDisplay": "2026-12-29 18:59:36Z",
+      "role": "first-block",
+      "targetSpec": 604
+    },
+    {
+      "block": 9830526,
+      "hash": "0x06e70a967e822a52c51d7295a1feec81ff43f998dbfc97e9d69fbfff789a41b4",
+      "spec": 603,
+      "timeUtc": "2026-12-29T18:59:24.000Z",
+      "timeUtcDisplay": "2026-12-29 18:59:24Z",
+      "role": "previous-block",
+      "targetSpec": 604
+    }
+  ]
+}

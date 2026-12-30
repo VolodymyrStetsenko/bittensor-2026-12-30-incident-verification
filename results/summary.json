@@ -1,0 +1,443 @@
+{
+  "rpc": "https://archive.chain.opentensor.ai",
+  "offline": true,
+  "scanFrom": 9832900,
+  "scanTo": 9833943,
+  "head": 9833943,
+  "headTime": "2026-12-30 06:22:48Z",
+  "startTime": "2026-12-30 02:54:12Z",
+  "specVersion": 604,
+  "codeHash": "0xd64f4d424435dc3fe6938f9ffaea60394fc3f2aff4640241715c7f7e143dbcaf",
+  "migrations": [
+    {
+      "block": 9832964,
+      "hash": "0x6e926bafea200c13c208b6277f98bb718d703901a79885671c6dc3afb69e3d58",
+      "time": 1798600020000,
+      "index": 6,
+      "extrinsicHash": "0xd225a3b599dc420253b7c2e1adff06102180372e6d306ff1b7fda7db11df9e4c",
+      "signed": false,
+      "account": "5G6XXKA1VYNQUYENJYjPvAzpms5p2m1kBZAtz7w5m9M1Wztn",
+      "commitmentAlg": "MlDsa65",
+      "commitmentHash": "0x6d02bcd2e91844ba383cf7cead4b44d3d5764f2648b1f4a72354711b1cbbfb72",
+      "proofBytes": 223298,
+      "proofSha256": "a2655ee72ffd8db17c5dda69875d060eb43e26bf280e56329e720902c3a960cb",
+      "success": true
+    },
+    {
+      "block": 9833544,
+      "hash": "0x9a0e6a28d21f54bddd27be5f79bf0dbc583a78da9b7adb6b9919ae9cb4cfaf7f",
+      "time": 1798606980000,
+      "index": 6,
+      "extrinsicHash": "0x95165d5e096f0cb0bfc1448162667835987911e0d8d65b8b2a49878fd3371aea",
+      "signed": false,
+      "account": "5FS3tiGfwi2g8YhCHC2cpvJ4YyBWgXX2sjvFRk9e53PYpvaU",
+      "commitmentAlg": "MlDsa65",
+      "commitmentHash": "0x6d02bcd2e91844ba383cf7cead4b44d3d5764f2648b1f4a72354711b1cbbfb72",
+      "proofBytes": 223298,
+      "proofSha256": "ed9ba6ca11940c3b920a5cf30f6f6ec6b90fdb8fee0613e0362b9b4a56c6f0e8",
+      "success": true
+    },
+    {
+      "block": 9833666,
+      "hash": "0xee088e551f672df9328c2eeb4ac3d55ef60ad2ce2401ffaee6c93f17f6e0170f",
+      "time": 1798608444000,
+      "index": 6,
+      "extrinsicHash": "0xb234726f74cbbefd1229b439bcc2fa589214920f65387c56b5d4cf6c417bc64c",
+      "signed": false,
+      "account": "5GYLM5xLj3rDmMLCYeagfbZG8Pa7V3jaxFGcPyzYc6YR7iYC",
+      "commitmentAlg": "MlDsa65",
+      "commitmentHash": "0x6d02bcd2e91844ba383cf7cead4b44d3d5764f2648b1f4a72354711b1cbbfb72",
+      "proofBytes": 223298,
+      "proofSha256": "87c0e37385249418715c88b4570dd3d21f869f77d59f97aee9001fd12a6c4668",
+      "success": true
+    },
+    {
+      "block": 9833678,
+      "hash": "0x3871bf7fe7df29ecfc3db38607d3024532de3656d6d75d10afe090cb97825923",
+      "time": 1798608588000,
+      "index": 6,
+      "extrinsicHash": "0xee432c73769305ff16d69c42dbee58c47fe60c654c9279c9e3d8e3fd8cfca1c9",
+      "signed": false,
+      "account": "5GYrTnhReLXCyhj7YZAWFFaDa1tZDUdnX6ZTqghNm4SSVP7K",
+      "commitmentAlg": "MlDsa65",
+      "commitmentHash": "0x6d02bcd2e91844ba383cf7cead4b44d3d5764f2648b1f4a72354711b1cbbfb72",
+      "proofBytes": 223298,
+      "proofSha256": "cc46e7d24a833599e2c0f5eb1ed1de475c319d33a8777eadeb1817f90639c12d",
+      "success": true
+    },
+    {
+      "block": 9833777,
+      "hash": "0xe897c5d094f3aa690c4076690d80af3d6ec1900dbf9157cf08cc49e3ef483ffd",
+      "time": 1798609776000,
+      "index": 6,
+      "extrinsicHash": "0xce0a7624f9f551ac7cb5e87e5176f2be44f6ce10cdc36259d80b4c72ab8411b0",
+      "signed": false,
+      "account": "5H7Tdwq3yVtv9NqdMuBmw8wQeoHVSP3VGXHKV3xwULqDt73C",
+      "commitmentAlg": "MlDsa65",
+      "commitmentHash": "0x6d02bcd2e91844ba383cf7cead4b44d3d5764f2648b1f4a72354711b1cbbfb72",
+      "proofBytes": 223298,
+      "proofSha256": "abb7fe16f6f435064c78e6fc04b95b44de2c0c60c3840c37a98798ef2a04a8c6",
+      "success": true
+    },
+    {
+      "block": 9833874,
+      "hash": "0x0640146cbe6f4d3fc0167f79a056862bf6cc2a9e2375c01e84a5d775e1744f1a",
+      "time": 1798610940000,
+      "index": 6,
+      "extrinsicHash": "0x97d0d52771dba1dc43f06a5c96b9b1b10b0a401c62b2c2af94823e540426b459",
+      "signed": false,
+      "account": "5GUkyA37dHnc1rEijDtvBe5yYNCpaNjaHGqB7DY9Kb2KgSj3",
+      "commitmentAlg": "MlDsa65",
+      "commitmentHash": "0x6d02bcd2e91844ba383cf7cead4b44d3d5764f2648b1f4a72354711b1cbbfb72",
+      "proofBytes": 223298,
+      "proofSha256": "6c8e6c3dd5be1699f0c68f7100c249905c86ede546876e6d784f41ce59bd740f",
+      "success": true
+    }
+  ],
+  "uniqueProofHashes": [
+    "a2655ee72ffd8db17c5dda69875d060eb43e26bf280e56329e720902c3a960cb",
+    "ed9ba6ca11940c3b920a5cf30f6f6ec6b90fdb8fee0613e0362b9b4a56c6f0e8",
+    "87c0e37385249418715c88b4570dd3d21f869f77d59f97aee9001fd12a6c4668",
+    "cc46e7d24a833599e2c0f5eb1ed1de475c319d33a8777eadeb1817f90639c12d",
+    "abb7fe16f6f435064c78e6fc04b95b44de2c0c60c3840c37a98798ef2a04a8c6",
+    "6c8e6c3dd5be1699f0c68f7100c249905c86ede546876e6d784f41ce59bd740f"
+  ],
+  "uniqueCommitments": [
+    "0x6d02bcd2e91844ba383cf7cead4b44d3d5764f2648b1f4a72354711b1cbbfb72"
+  ],
+  "destSumRao": "195013593005253",
+  "destSumTao": "195013.593005253",
+  "collectorSumTao": "34142.98780179",
+  "boundOutSumTao": "229156.580807043",
+  "perAccount": [
+    {
+      "account": "5G6XXKA1VYNQUYENJYjPvAzpms5p2m1kBZAtz7w5m9M1Wztn",
+      "transfersToDest": 0,
+      "taoToDest": "0",
+      "revealed": true
+    },
+    {
+      "account": "5FS3tiGfwi2g8YhCHC2cpvJ4YyBWgXX2sjvFRk9e53PYpvaU",
+      "transfersToDest": 1,
+      "taoToDest": "30267.279536396",
+      "revealed": true
+    },
+    {
+      "account": "5GYLM5xLj3rDmMLCYeagfbZG8Pa7V3jaxFGcPyzYc6YR7iYC",
+      "transfersToDest": 0,
+      "taoToDest": "0",
+      "revealed": false
+    },
+    {
+      "account": "5GYrTnhReLXCyhj7YZAWFFaDa1tZDUdnX6ZTqghNm4SSVP7K",
+      "transfersToDest": 1,
+      "taoToDest": "25253.026886386",
+      "revealed": true
+    },
+    {
+      "account": "5H7Tdwq3yVtv9NqdMuBmw8wQeoHVSP3VGXHKV3xwULqDt73C",
+      "transfersToDest": 1,
+      "taoToDest": "31429.519155869",
+      "revealed": true
+    },
+    {
+      "account": "5GUkyA37dHnc1rEijDtvBe5yYNCpaNjaHGqB7DY9Kb2KgSj3",
+      "transfersToDest": 1,
+      "taoToDest": "108063.767426602",
+      "revealed": true
+    }
+  ],
+  "endState": [
+    {
+      "account": "5G6XXKA1VYNQUYENJYjPvAzpms5p2m1kBZAtz7w5m9M1Wztn",
+      "freeRao": "500",
+      "freeTao": "0.0000005",
+      "nonce": "13",
+      "commitment": null,
+      "pqKeyScheme": "MlDsa65",
+      "pqPubkeyPrefix": "0x40f1ae4082f691d3",
+      "pqPubkey": "0x40f1ae4082f691d36e48cfc61b17b0dd4f52d9e79636b3eab0dc72f7563c0d0226a36da3bd59d9d93d8524b9c6eac006396f5d805efd958103da75d9ebf87be966f79167a3dba9c5289edb1e92cc464cb44e1c46b41ea5775e5a6d6543135710eeb5df5811320dd271588626cb534f4991da43237ee2e1f5bcc4fd820288f0460fdf6c3c116b4960fe9fbeab3a8bf5ae083328b0afcf97e058b6a76669c04a9da9e487c8225c59fd12e7e77fef7a55c33a79a8b3819916dc9c77e3ee819b928eca4a831669cac072cdb351365bd5044eee2064b30b9173c7030e9fc71da0972558e823c01a619c5411991dd0e89ac149f08e42b38c415554050e335e63658a30d533bd34f34245da867ec81afaac673a873f349ebafcefbaf3cabd8efd7614ead5948da616c5c008ad2ad23676c4af6122d734b06bdffcfa43e3e9574ce518717c37b98fc78eee75bdfba74d4e72750db342becfb1260c611b33c5cc49d582602ec96615863ce064d1881d558135f6e1b1514ca73ebc8f82bfb21ce38ab191292d83178f457a68bdd27701659fb9eabd9ef8547257926a71f24d9e27a76b1bafc264b9d0e83c37d3dea8dd9794073cba6b71036102b8ae28263ca4239532e74e761ef2191b82bbbca9b50b0d12e4ec6e2841c0c562d4860977dd817876410bd4d1aae7ef8f5f481fd3c64e812e04d0da4a5d9f2da135e1a9bc2a5e15d77acd13869a5a85eb3defab5d9953294b8130864e5186a07c2605c5111d41fb90e4e6f528b47c1556270f203ebb041d835572f79978217af42ae45fd00b3063183aca3c946776b1f61dc03a7fc78a43282911d00c4c80ae2b96b68b2f0758ba7077cab16c06a9c2a0875d1652a51764e01fbf2c7a760cfb09ad5777a40fcf3f04db0ec0bb5eba9e52f3442f1be16e92479e7560f1e6e9bb47cb210d0604bb360d598486f5deb249bfe481b0770189abfca8d100534c06f04a999919ee2375d275d012c1fa84cec5e801daf93a461d7085fb05c68f1b52854ac8d514a1513a9397c0ba057f97c5be769edb2c53fa3562f2eb2bedd1fde0805c303dab40082ea705318c8f7bc0482e21aef372b2d8d840689b6f8f13814f35c9e93a2d3105eb49990723927507f179ea274b9b7ee245bfbfe42364f51b1b2fa11e2bed0eda24e6da2507c33f0f287428a635f0eef48d85c3b64a296427f5ef25658587f670f2533fc174d5758b9b61223a80214ba83bd3abfbc916e5a703a02dfd2e89f44e4825bfe562f63246dedc90c321c3c99164c3b43c2de377ee6d68d66dcabe14e1030f428eee63421114dc39ea47d9e220c817d04f57918f529af20a275f9de33f43e8ad718eb0b2366e1c99455894bc87bba2eb664dc4750c7d8c1667d3e45d4b201acb3a992c9cf62a41b0e0ac6d375caa1c67f5b37026bb22998a506524656746ab8c99282dac6483191a6910efa1c2c2bc237fd676e5523c52cfdf4fafa7820dfe137748a43fe759b1519121b06b3e95eb569dde729c4293c29fd695905a49a80016e2f043f091888f43e82805eb211fc7b8301886bd3e09884e092c74e7016d8b81f42f3321f1a8fea1802cdb0217825cac418b0673d3e906ffb3b82d71b299aa0de022adea72313a920e31afe0f3c3f74473962dfe4978cfd88dbc09d02f826e744e715705bd9dd0be8713dba9a5b3633c7f7619b86fc235a2c666da16a677dcff3e5d9322be8514479a5f0c45750a0f22b67b1994f9d396e3d39ff70dd7e464a58b2124cd6bbae7a74c92b4cd1b35be0626d3130c089804c99771d513ffa1fb7939df213b769677082fe519ee196d3cd950aa8cb0ff7a2c203cac6a9458f877b680bfb02d467cb3d632aa74d355a1661565cf8468e78f8cb221011ed39cf40663f84fd0959835deac1c9de28e0a439ef8eae655ccd91ce449d81b29400716ba808007e4ac2b4be7d6ceb9d431107f93dc5d26b5d1e5d22aa41de741134e099fa72152ab41e65d6562d0a92be09c65fe3bc69bc1b37df2535c3dac681312f0c177198dbb25d949fc0edd28b9957cf2d8ee50fde79d1906cf3415ec9ae0143eb2fdccc1da0d9ff55dbf8722efad2e551abd6eda06c57731a3b8bb8271388bcd58aae50ccd933c404c11608b799dcd500317cea5f68b6f1acdcab8a5e8e7cd8cf283ac7375856d544a37c20fa460201d4ed42c83dc641a2a829c88718fd0e5e39dd667f03b498a21e987857f6428349e45246925d1d48adb00ead2b6708f77fd8a973b13d12d83bc7dd9400e177a7ed9f41e09a4724986b902c279f70a5f89ab8e0fed4145f81eb2a9f02225de0971f1419bfb2bb768266a8f83875100fcdfb565ba8ed4c597b71d38f58c1d97a6e5bb9a04b9192b058c06d49ac89871cb089aa2fee845ca0bf36fd783332f5e78b88e1af2c75bbab28140c019c91d3aa7f6a0930d087118f24b56f7892b08d57f5eefd3fe7e43e6f079bb8abee227c2eb08e47cf31c81a13797c6aaa3403e064b2ca8ea9cfaa481a22858016e4979106d9bd4ca0e2d307ea461cee29eada6bea3753c09b88e2e498e1e37e79fc6a57618e57c3bd385464894c39a615d35294e27db51b9057797dc5ec393769c3c48466d2096ccecc697bcd7e80f035274cada973069458cafa85811d5cf0556372f54c86cd565e4444f17bf6b7cb6c11a456e2248bd3cf59ad682e2c7b9cb580a45822fcb8cd385da3c4cce1dad2dab83a0791ef50245f98445689c1866e13831d7ff9378707f37a8f8d1",
+      "stakeRao": "0",
+      "stakeTao": "0",
+      "stakePositions": 0,
+      "stakeRows": [],
+      "stakeMissing": false
+    },
+    {
+      "account": "5FS3tiGfwi2g8YhCHC2cpvJ4YyBWgXX2sjvFRk9e53PYpvaU",
+      "freeRao": "500",
+      "freeTao": "0.0000005",
+      "nonce": "40",
+      "commitment": null,
+      "pqKeyScheme": "MlDsa65",
+      "pqPubkeyPrefix": "0x40f1ae4082f691d3",
+      "pqPubkey": "0x40f1ae4082f691d36e48cfc61b17b0dd4f52d9e79636b3eab0dc72f7563c0d0226a36da3bd59d9d93d8524b9c6eac006396f5d805efd958103da75d9ebf87be966f79167a3dba9c5289edb1e92cc464cb44e1c46b41ea5775e5a6d6543135710eeb5df5811320dd271588626cb534f4991da43237ee2e1f5bcc4fd820288f0460fdf6c3c116b4960fe9fbeab3a8bf5ae083328b0afcf97e058b6a76669c04a9da9e487c8225c59fd12e7e77fef7a55c33a79a8b3819916dc9c77e3ee819b928eca4a831669cac072cdb351365bd5044eee2064b30b9173c7030e9fc71da0972558e823c01a619c5411991dd0e89ac149f08e42b38c415554050e335e63658a30d533bd34f34245da867ec81afaac673a873f349ebafcefbaf3cabd8efd7614ead5948da616c5c008ad2ad23676c4af6122d734b06bdffcfa43e3e9574ce518717c37b98fc78eee75bdfba74d4e72750db342becfb1260c611b33c5cc49d582602ec96615863ce064d1881d558135f6e1b1514ca73ebc8f82bfb21ce38ab191292d83178f457a68bdd27701659fb9eabd9ef8547257926a71f24d9e27a76b1bafc264b9d0e83c37d3dea8dd9794073cba6b71036102b8ae28263ca4239532e74e761ef2191b82bbbca9b50b0d12e4ec6e2841c0c562d4860977dd817876410bd4d1aae7ef8f5f481fd3c64e812e04d0da4a5d9f2da135e1a9bc2a5e15d77acd13869a5a85eb3defab5d9953294b8130864e5186a07c2605c5111d41fb90e4e6f528b47c1556270f203ebb041d835572f79978217af42ae45fd00b3063183aca3c946776b1f61dc03a7fc78a43282911d00c4c80ae2b96b68b2f0758ba7077cab16c06a9c2a0875d1652a51764e01fbf2c7a760cfb09ad5777a40fcf3f04db0ec0bb5eba9e52f3442f1be16e92479e7560f1e6e9bb47cb210d0604bb360d598486f5deb249bfe481b0770189abfca8d100534c06f04a999919ee2375d275d012c1fa84cec5e801daf93a461d7085fb05c68f1b52854ac8d514a1513a9397c0ba057f97c5be769edb2c53fa3562f2eb2bedd1fde0805c303dab40082ea705318c8f7bc0482e21aef372b2d8d840689b6f8f13814f35c9e93a2d3105eb49990723927507f179ea274b9b7ee245bfbfe42364f51b1b2fa11e2bed0eda24e6da2507c33f0f287428a635f0eef48d85c3b64a296427f5ef25658587f670f2533fc174d5758b9b61223a80214ba83bd3abfbc916e5a703a02dfd2e89f44e4825bfe562f63246dedc90c321c3c99164c3b43c2de377ee6d68d66dcabe14e1030f428eee63421114dc39ea47d9e220c817d04f57918f529af20a275f9de33f43e8ad718eb0b2366e1c99455894bc87bba2eb664dc4750c7d8c1667d3e45d4b201acb3a992c9cf62a41b0e0ac6d375caa1c67f5b37026bb22998a506524656746ab8c99282dac6483191a6910efa1c2c2bc237fd676e5523c52cfdf4fafa7820dfe137748a43fe759b1519121b06b3e95eb569dde729c4293c29fd695905a49a80016e2f043f091888f43e82805eb211fc7b8301886bd3e09884e092c74e7016d8b81f42f3321f1a8fea1802cdb0217825cac418b0673d3e906ffb3b82d71b299aa0de022adea72313a920e31afe0f3c3f74473962dfe4978cfd88dbc09d02f826e744e715705bd9dd0be8713dba9a5b3633c7f7619b86fc235a2c666da16a677dcff3e5d9322be8514479a5f0c45750a0f22b67b1994f9d396e3d39ff70dd7e464a58b2124cd6bbae7a74c92b4cd1b35be0626d3130c089804c99771d513ffa1fb7939df213b769677082fe519ee196d3cd950aa8cb0ff7a2c203cac6a9458f877b680bfb02d467cb3d632aa74d355a1661565cf8468e78f8cb221011ed39cf40663f84fd0959835deac1c9de28e0a439ef8eae655ccd91ce449d81b29400716ba808007e4ac2b4be7d6ceb9d431107f93dc5d26b5d1e5d22aa41de741134e099fa72152ab41e65d6562d0a92be09c65fe3bc69bc1b37df2535c3dac681312f0c177198dbb25d949fc0edd28b9957cf2d8ee50fde79d1906cf3415ec9ae0143eb2fdccc1da0d9ff55dbf8722efad2e551abd6eda06c57731a3b8bb8271388bcd58aae50ccd933c404c11608b799dcd500317cea5f68b6f1acdcab8a5e8e7cd8cf283ac7375856d544a37c20fa460201d4ed42c83dc641a2a829c88718fd0e5e39dd667f03b498a21e987857f6428349e45246925d1d48adb00ead2b6708f77fd8a973b13d12d83bc7dd9400e177a7ed9f41e09a4724986b902c279f70a5f89ab8e0fed4145f81eb2a9f02225de0971f1419bfb2bb768266a8f83875100fcdfb565ba8ed4c597b71d38f58c1d97a6e5bb9a04b9192b058c06d49ac89871cb089aa2fee845ca0bf36fd783332f5e78b88e1af2c75bbab28140c019c91d3aa7f6a0930d087118f24b56f7892b08d57f5eefd3fe7e43e6f079bb8abee227c2eb08e47cf31c81a13797c6aaa3403e064b2ca8ea9cfaa481a22858016e4979106d9bd4ca0e2d307ea461cee29eada6bea3753c09b88e2e498e1e37e79fc6a57618e57c3bd385464894c39a615d35294e27db51b9057797dc5ec393769c3c48466d2096ccecc697bcd7e80f035274cada973069458cafa85811d5cf0556372f54c86cd565e4444f17bf6b7cb6c11a456e2248bd3cf59ad682e2c7b9cb580a45822fcb8cd385da3c4cce1dad2dab83a0791ef50245f98445689c1866e13831d7ff9378707f37a8f8d1",
+      "stakeRao": "0",
+      "stakeTao": "0",
+      "stakePositions": 0,
+      "stakeRows": [],
+      "stakeMissing": false
+    },
+    {
+      "account": "5GYLM5xLj3rDmMLCYeagfbZG8Pa7V3jaxFGcPyzYc6YR7iYC",
+      "freeRao": "1000001000",
+      "freeTao": "1.000001",
+      "nonce": "1",
+      "commitment": {
+        "alg": "MlDsa65",
+        "hash_": "0x6d02bcd2e91844ba383cf7cead4b44d3d5764f2648b1f4a72354711b1cbbfb72"
+      },
+      "pqKeyScheme": null,
+      "pqPubkeyPrefix": "",
+      "pqPubkey": "",
+      "stakeRao": "20370586848301",
+      "stakeTao": "20370.586848301",
+      "stakePositions": 1,
+      "stakeRows": [
+        {
+          "netuid": 0,
+          "stakeRao": "20370586848301"
+        }
+      ],
+      "stakeMissing": false
+    },
+    {
+      "account": "5GYrTnhReLXCyhj7YZAWFFaDa1tZDUdnX6ZTqghNm4SSVP7K",
+      "freeRao": "500",
+      "freeTao": "0.0000005",
+      "nonce": "1478",
+      "commitment": null,
+      "pqKeyScheme": "MlDsa65",
+      "pqPubkeyPrefix": "0x40f1ae4082f691d3",
+      "pqPubkey": "0x40f1ae4082f691d36e48cfc61b17b0dd4f52d9e79636b3eab0dc72f7563c0d0226a36da3bd59d9d93d8524b9c6eac006396f5d805efd958103da75d9ebf87be966f79167a3dba9c5289edb1e92cc464cb44e1c46b41ea5775e5a6d6543135710eeb5df5811320dd271588626cb534f4991da43237ee2e1f5bcc4fd820288f0460fdf6c3c116b4960fe9fbeab3a8bf5ae083328b0afcf97e058b6a76669c04a9da9e487c8225c59fd12e7e77fef7a55c33a79a8b3819916dc9c77e3ee819b928eca4a831669cac072cdb351365bd5044eee2064b30b9173c7030e9fc71da0972558e823c01a619c5411991dd0e89ac149f08e42b38c415554050e335e63658a30d533bd34f34245da867ec81afaac673a873f349ebafcefbaf3cabd8efd7614ead5948da616c5c008ad2ad23676c4af6122d734b06bdffcfa43e3e9574ce518717c37b98fc78eee75bdfba74d4e72750db342becfb1260c611b33c5cc49d582602ec96615863ce064d1881d558135f6e1b1514ca73ebc8f82bfb21ce38ab191292d83178f457a68bdd27701659fb9eabd9ef8547257926a71f24d9e27a76b1bafc264b9d0e83c37d3dea8dd9794073cba6b71036102b8ae28263ca4239532e74e761ef2191b82bbbca9b50b0d12e4ec6e2841c0c562d4860977dd817876410bd4d1aae7ef8f5f481fd3c64e812e04d0da4a5d9f2da135e1a9bc2a5e15d77acd13869a5a85eb3defab5d9953294b8130864e5186a07c2605c5111d41fb90e4e6f528b47c1556270f203ebb041d835572f79978217af42ae45fd00b3063183aca3c946776b1f61dc03a7fc78a43282911d00c4c80ae2b96b68b2f0758ba7077cab16c06a9c2a0875d1652a51764e01fbf2c7a760cfb09ad5777a40fcf3f04db0ec0bb5eba9e52f3442f1be16e92479e7560f1e6e9bb47cb210d0604bb360d598486f5deb249bfe481b0770189abfca8d100534c06f04a999919ee2375d275d012c1fa84cec5e801daf93a461d7085fb05c68f1b52854ac8d514a1513a9397c0ba057f97c5be769edb2c53fa3562f2eb2bedd1fde0805c303dab40082ea705318c8f7bc0482e21aef372b2d8d840689b6f8f13814f35c9e93a2d3105eb49990723927507f179ea274b9b7ee245bfbfe42364f51b1b2fa11e2bed0eda24e6da2507c33f0f287428a635f0eef48d85c3b64a296427f5ef25658587f670f2533fc174d5758b9b61223a80214ba83bd3abfbc916e5a703a02dfd2e89f44e4825bfe562f63246dedc90c321c3c99164c3b43c2de377ee6d68d66dcabe14e1030f428eee63421114dc39ea47d9e220c817d04f57918f529af20a275f9de33f43e8ad718eb0b2366e1c99455894bc87bba2eb664dc4750c7d8c1667d3e45d4b201acb3a992c9cf62a41b0e0ac6d375caa1c67f5b37026bb22998a506524656746ab8c99282dac6483191a6910efa1c2c2bc237fd676e5523c52cfdf4fafa7820dfe137748a43fe759b1519121b06b3e95eb569dde729c4293c29fd695905a49a80016e2f043f091888f43e82805eb211fc7b8301886bd3e09884e092c74e7016d8b81f42f3321f1a8fea1802cdb0217825cac418b0673d3e906ffb3b82d71b299aa0de022adea72313a920e31afe0f3c3f74473962dfe4978cfd88dbc09d02f826e744e715705bd9dd0be8713dba9a5b3633c7f7619b86fc235a2c666da16a677dcff3e5d9322be8514479a5f0c45750a0f22b67b1994f9d396e3d39ff70dd7e464a58b2124cd6bbae7a74c92b4cd1b35be0626d3130c089804c99771d513ffa1fb7939df213b769677082fe519ee196d3cd950aa8cb0ff7a2c203cac6a9458f877b680bfb02d467cb3d632aa74d355a1661565cf8468e78f8cb221011ed39cf40663f84fd0959835deac1c9de28e0a439ef8eae655ccd91ce449d81b29400716ba808007e4ac2b4be7d6ceb9d431107f93dc5d26b5d1e5d22aa41de741134e099fa72152ab41e65d6562d0a92be09c65fe3bc69bc1b37df2535c3dac681312f0c177198dbb25d949fc0edd28b9957cf2d8ee50fde79d1906cf3415ec9ae0143eb2fdccc1da0d9ff55dbf8722efad2e551abd6eda06c57731a3b8bb8271388bcd58aae50ccd933c404c11608b799dcd500317cea5f68b6f1acdcab8a5e8e7cd8cf283ac7375856d544a37c20fa460201d4ed42c83dc641a2a829c88718fd0e5e39dd667f03b498a21e987857f6428349e45246925d1d48adb00ead2b6708f77fd8a973b13d12d83bc7dd9400e177a7ed9f41e09a4724986b902c279f70a5f89ab8e0fed4145f81eb2a9f02225de0971f1419bfb2bb768266a8f83875100fcdfb565ba8ed4c597b71d38f58c1d97a6e5bb9a04b9192b058c06d49ac89871cb089aa2fee845ca0bf36fd783332f5e78b88e1af2c75bbab28140c019c91d3aa7f6a0930d087118f24b56f7892b08d57f5eefd3fe7e43e6f079bb8abee227c2eb08e47cf31c81a13797c6aaa3403e064b2ca8ea9cfaa481a22858016e4979106d9bd4ca0e2d307ea461cee29eada6bea3753c09b88e2e498e1e37e79fc6a57618e57c3bd385464894c39a615d35294e27db51b9057797dc5ec393769c3c48466d2096ccecc697bcd7e80f035274cada973069458cafa85811d5cf0556372f54c86cd565e4444f17bf6b7cb6c11a456e2248bd3cf59ad682e2c7b9cb580a45822fcb8cd385da3c4cce1dad2dab83a0791ef50245f98445689c1866e13831d7ff9378707f37a8f8d1",
+      "stakeRao": "0",
+      "stakeTao": "0",
+      "stakePositions": 0,
+      "stakeRows": [],
+      "stakeMissing": false
+    },
+    {
+      "account": "5H7Tdwq3yVtv9NqdMuBmw8wQeoHVSP3VGXHKV3xwULqDt73C",
+      "freeRao": "500",
+      "freeTao": "0.0000005",
+      "nonce": "20",
+      "commitment": null,
+      "pqKeyScheme": "MlDsa65",
+      "pqPubkeyPrefix": "0x40f1ae4082f691d3",
+      "pqPubkey": "0x40f1ae4082f691d36e48cfc61b17b0dd4f52d9e79636b3eab0dc72f7563c0d0226a36da3bd59d9d93d8524b9c6eac006396f5d805efd958103da75d9ebf87be966f79167a3dba9c5289edb1e92cc464cb44e1c46b41ea5775e5a6d6543135710eeb5df5811320dd271588626cb534f4991da43237ee2e1f5bcc4fd820288f0460fdf6c3c116b4960fe9fbeab3a8bf5ae083328b0afcf97e058b6a76669c04a9da9e487c8225c59fd12e7e77fef7a55c33a79a8b3819916dc9c77e3ee819b928eca4a831669cac072cdb351365bd5044eee2064b30b9173c7030e9fc71da0972558e823c01a619c5411991dd0e89ac149f08e42b38c415554050e335e63658a30d533bd34f34245da867ec81afaac673a873f349ebafcefbaf3cabd8efd7614ead5948da616c5c008ad2ad23676c4af6122d734b06bdffcfa43e3e9574ce518717c37b98fc78eee75bdfba74d4e72750db342becfb1260c611b33c5cc49d582602ec96615863ce064d1881d558135f6e1b1514ca73ebc8f82bfb21ce38ab191292d83178f457a68bdd27701659fb9eabd9ef8547257926a71f24d9e27a76b1bafc264b9d0e83c37d3dea8dd9794073cba6b71036102b8ae28263ca4239532e74e761ef2191b82bbbca9b50b0d12e4ec6e2841c0c562d4860977dd817876410bd4d1aae7ef8f5f481fd3c64e812e04d0da4a5d9f2da135e1a9bc2a5e15d77acd13869a5a85eb3defab5d9953294b8130864e5186a07c2605c5111d41fb90e4e6f528b47c1556270f203ebb041d835572f79978217af42ae45fd00b3063183aca3c946776b1f61dc03a7fc78a43282911d00c4c80ae2b96b68b2f0758ba7077cab16c06a9c2a0875d1652a51764e01fbf2c7a760cfb09ad5777a40fcf3f04db0ec0bb5eba9e52f3442f1be16e92479e7560f1e6e9bb47cb210d0604bb360d598486f5deb249bfe481b0770189abfca8d100534c06f04a999919ee2375d275d012c1fa84cec5e801daf93a461d7085fb05c68f1b52854ac8d514a1513a9397c0ba057f97c5be769edb2c53fa3562f2eb2bedd1fde0805c303dab40082ea705318c8f7bc0482e21aef372b2d8d840689b6f8f13814f35c9e93a2d3105eb49990723927507f179ea274b9b7ee245bfbfe42364f51b1b2fa11e2bed0eda24e6da2507c33f0f287428a635f0eef48d85c3b64a296427f5ef25658587f670f2533fc174d5758b9b61223a80214ba83bd3abfbc916e5a703a02dfd2e89f44e4825bfe562f63246dedc90c321c3c99164c3b43c2de377ee6d68d66dcabe14e1030f428eee63421114dc39ea47d9e220c817d04f57918f529af20a275f9de33f43e8ad718eb0b2366e1c99455894bc87bba2eb664dc4750c7d8c1667d3e45d4b201acb3a992c9cf62a41b0e0ac6d375caa1c67f5b37026bb22998a506524656746ab8c99282dac6483191a6910efa1c2c2bc237fd676e5523c52cfdf4fafa7820dfe137748a43fe759b1519121b06b3e95eb569dde729c4293c29fd695905a49a80016e2f043f091888f43e82805eb211fc7b8301886bd3e09884e092c74e7016d8b81f42f3321f1a8fea1802cdb0217825cac418b0673d3e906ffb3b82d71b299aa0de022adea72313a920e31afe0f3c3f74473962dfe4978cfd88dbc09d02f826e744e715705bd9dd0be8713dba9a5b3633c7f7619b86fc235a2c666da16a677dcff3e5d9322be8514479a5f0c45750a0f22b67b1994f9d396e3d39ff70dd7e464a58b2124cd6bbae7a74c92b4cd1b35be0626d3130c089804c99771d513ffa1fb7939df213b769677082fe519ee196d3cd950aa8cb0ff7a2c203cac6a9458f877b680bfb02d467cb3d632aa74d355a1661565cf8468e78f8cb221011ed39cf40663f84fd0959835deac1c9de28e0a439ef8eae655ccd91ce449d81b29400716ba808007e4ac2b4be7d6ceb9d431107f93dc5d26b5d1e5d22aa41de741134e099fa72152ab41e65d6562d0a92be09c65fe3bc69bc1b37df2535c3dac681312f0c177198dbb25d949fc0edd28b9957cf2d8ee50fde79d1906cf3415ec9ae0143eb2fdccc1da0d9ff55dbf8722efad2e551abd6eda06c57731a3b8bb8271388bcd58aae50ccd933c404c11608b799dcd500317cea5f68b6f1acdcab8a5e8e7cd8cf283ac7375856d544a37c20fa460201d4ed42c83dc641a2a829c88718fd0e5e39dd667f03b498a21e987857f6428349e45246925d1d48adb00ead2b6708f77fd8a973b13d12d83bc7dd9400e177a7ed9f41e09a4724986b902c279f70a5f89ab8e0fed4145f81eb2a9f02225de0971f1419bfb2bb768266a8f83875100fcdfb565ba8ed4c597b71d38f58c1d97a6e5bb9a04b9192b058c06d49ac89871cb089aa2fee845ca0bf36fd783332f5e78b88e1af2c75bbab28140c019c91d3aa7f6a0930d087118f24b56f7892b08d57f5eefd3fe7e43e6f079bb8abee227c2eb08e47cf31c81a13797c6aaa3403e064b2ca8ea9cfaa481a22858016e4979106d9bd4ca0e2d307ea461cee29eada6bea3753c09b88e2e498e1e37e79fc6a57618e57c3bd385464894c39a615d35294e27db51b9057797dc5ec393769c3c48466d2096ccecc697bcd7e80f035274cada973069458cafa85811d5cf0556372f54c86cd565e4444f17bf6b7cb6c11a456e2248bd3cf59ad682e2c7b9cb580a45822fcb8cd385da3c4cce1dad2dab83a0791ef50245f98445689c1866e13831d7ff9378707f37a8f8d1",
+      "stakeRao": "0",
+      "stakeTao": "0",
+      "stakePositions": 0,
+      "stakeRows": [],
+      "stakeMissing": false
+    },
+    {
+      "account": "5GUkyA37dHnc1rEijDtvBe5yYNCpaNjaHGqB7DY9Kb2KgSj3",
+      "freeRao": "939005",
+      "freeTao": "0.000939005",
+      "nonce": "1",
+      "commitment": null,
+      "pqKeyScheme": "MlDsa65",
+      "pqPubkeyPrefix": "0x40f1ae4082f691d3",
+      "pqPubkey": "0x40f1ae4082f691d36e48cfc61b17b0dd4f52d9e79636b3eab0dc72f7563c0d0226a36da3bd59d9d93d8524b9c6eac006396f5d805efd958103da75d9ebf87be966f79167a3dba9c5289edb1e92cc464cb44e1c46b41ea5775e5a6d6543135710eeb5df5811320dd271588626cb534f4991da43237ee2e1f5bcc4fd820288f0460fdf6c3c116b4960fe9fbeab3a8bf5ae083328b0afcf97e058b6a76669c04a9da9e487c8225c59fd12e7e77fef7a55c33a79a8b3819916dc9c77e3ee819b928eca4a831669cac072cdb351365bd5044eee2064b30b9173c7030e9fc71da0972558e823c01a619c5411991dd0e89ac149f08e42b38c415554050e335e63658a30d533bd34f34245da867ec81afaac673a873f349ebafcefbaf3cabd8efd7614ead5948da616c5c008ad2ad23676c4af6122d734b06bdffcfa43e3e9574ce518717c37b98fc78eee75bdfba74d4e72750db342becfb1260c611b33c5cc49d582602ec96615863ce064d1881d558135f6e1b1514ca73ebc8f82bfb21ce38ab191292d83178f457a68bdd27701659fb9eabd9ef8547257926a71f24d9e27a76b1bafc264b9d0e83c37d3dea8dd9794073cba6b71036102b8ae28263ca4239532e74e761ef2191b82bbbca9b50b0d12e4ec6e2841c0c562d4860977dd817876410bd4d1aae7ef8f5f481fd3c64e812e04d0da4a5d9f2da135e1a9bc2a5e15d77acd13869a5a85eb3defab5d9953294b8130864e5186a07c2605c5111d41fb90e4e6f528b47c1556270f203ebb041d835572f79978217af42ae45fd00b3063183aca3c946776b1f61dc03a7fc78a43282911d00c4c80ae2b96b68b2f0758ba7077cab16c06a9c2a0875d1652a51764e01fbf2c7a760cfb09ad5777a40fcf3f04db0ec0bb5eba9e52f3442f1be16e92479e7560f1e6e9bb47cb210d0604bb360d598486f5deb249bfe481b0770189abfca8d100534c06f04a999919ee2375d275d012c1fa84cec5e801daf93a461d7085fb05c68f1b52854ac8d514a1513a9397c0ba057f97c5be769edb2c53fa3562f2eb2bedd1fde0805c303dab40082ea705318c8f7bc0482e21aef372b2d8d840689b6f8f13814f35c9e93a2d3105eb49990723927507f179ea274b9b7ee245bfbfe42364f51b1b2fa11e2bed0eda24e6da2507c33f0f287428a635f0eef48d85c3b64a296427f5ef25658587f670f2533fc174d5758b9b61223a80214ba83bd3abfbc916e5a703a02dfd2e89f44e4825bfe562f63246dedc90c321c3c99164c3b43c2de377ee6d68d66dcabe14e1030f428eee63421114dc39ea47d9e220c817d04f57918f529af20a275f9de33f43e8ad718eb0b2366e1c99455894bc87bba2eb664dc4750c7d8c1667d3e45d4b201acb3a992c9cf62a41b0e0ac6d375caa1c67f5b37026bb22998a506524656746ab8c99282dac6483191a6910efa1c2c2bc237fd676e5523c52cfdf4fafa7820dfe137748a43fe759b1519121b06b3e95eb569dde729c4293c29fd695905a49a80016e2f043f091888f43e82805eb211fc7b8301886bd3e09884e092c74e7016d8b81f42f3321f1a8fea1802cdb0217825cac418b0673d3e906ffb3b82d71b299aa0de022adea72313a920e31afe0f3c3f74473962dfe4978cfd88dbc09d02f826e744e715705bd9dd0be8713dba9a5b3633c7f7619b86fc235a2c666da16a677dcff3e5d9322be8514479a5f0c45750a0f22b67b1994f9d396e3d39ff70dd7e464a58b2124cd6bbae7a74c92b4cd1b35be0626d3130c089804c99771d513ffa1fb7939df213b769677082fe519ee196d3cd950aa8cb0ff7a2c203cac6a9458f877b680bfb02d467cb3d632aa74d355a1661565cf8468e78f8cb221011ed39cf40663f84fd0959835deac1c9de28e0a439ef8eae655ccd91ce449d81b29400716ba808007e4ac2b4be7d6ceb9d431107f93dc5d26b5d1e5d22aa41de741134e099fa72152ab41e65d6562d0a92be09c65fe3bc69bc1b37df2535c3dac681312f0c177198dbb25d949fc0edd28b9957cf2d8ee50fde79d1906cf3415ec9ae0143eb2fdccc1da0d9ff55dbf8722efad2e551abd6eda06c57731a3b8bb8271388bcd58aae50ccd933c404c11608b799dcd500317cea5f68b6f1acdcab8a5e8e7cd8cf283ac7375856d544a37c20fa460201d4ed42c83dc641a2a829c88718fd0e5e39dd667f03b498a21e987857f6428349e45246925d1d48adb00ead2b6708f77fd8a973b13d12d83bc7dd9400e177a7ed9f41e09a4724986b902c279f70a5f89ab8e0fed4145f81eb2a9f02225de0971f1419bfb2bb768266a8f83875100fcdfb565ba8ed4c597b71d38f58c1d97a6e5bb9a04b9192b058c06d49ac89871cb089aa2fee845ca0bf36fd783332f5e78b88e1af2c75bbab28140c019c91d3aa7f6a0930d087118f24b56f7892b08d57f5eefd3fe7e43e6f079bb8abee227c2eb08e47cf31c81a13797c6aaa3403e064b2ca8ea9cfaa481a22858016e4979106d9bd4ca0e2d307ea461cee29eada6bea3753c09b88e2e498e1e37e79fc6a57618e57c3bd385464894c39a615d35294e27db51b9057797dc5ec393769c3c48466d2096ccecc697bcd7e80f035274cada973069458cafa85811d5cf0556372f54c86cd565e4444f17bf6b7cb6c11a456e2248bd3cf59ad682e2c7b9cb580a45822fcb8cd385da3c4cce1dad2dab83a0791ef50245f98445689c1866e13831d7ff9378707f37a8f8d1",
+      "stakeRao": "0",
+      "stakeTao": "0",
+      "stakePositions": 0,
+      "stakeRows": [],
+      "stakeMissing": false
+    },
+    {
+      "account": "5FyabsKf7VWC6YWM1DqaZCAuBWYRafoDn4GRZmGZcgTx6ZtL",
+      "freeRao": "69161295750508",
+      "freeTao": "69161.295750508",
+      "nonce": "48",
+      "commitment": null,
+      "pqKeyScheme": null,
+      "pqPubkeyPrefix": "",
+      "pqPubkey": "",
+      "stakeRao": "0",
+      "stakeTao": "0",
+      "stakePositions": 0,
+      "stakeRows": [],
+      "stakeMissing": false
+    },
+    {
+      "account": "5GnZ9yNhFP6jvDbGEmSPpdE7cxwVN1w2N7hAKVATQ8GQgXJJ",
+      "freeRao": "0",
+      "freeTao": "0",
+      "nonce": "3",
+      "commitment": null,
+      "pqKeyScheme": null,
+      "pqPubkeyPrefix": "",
+      "pqPubkey": "",
+      "stakeRao": "0",
+      "stakeTao": "0",
+      "stakePositions": 0,
+      "stakeRows": [],
+      "stakeMissing": false
+    }
+  ],
+  "pqEvents": [
+    {
+      "block": 9832964,
+      "time": "2026-12-30 03:07:00Z",
+      "name": "pqKeys.PqCommitmentBound",
+      "data": {
+        "account": "5G6XXKA1VYNQUYENJYjPvAzpms5p2m1kBZAtz7w5m9M1Wztn"
+      }
+    },
+    {
+      "block": 9832965,
+      "time": "2026-12-30 03:07:12Z",
+      "name": "pqKeys.PqKeyRevealed",
+      "data": {
+        "account": "5G6XXKA1VYNQUYENJYjPvAzpms5p2m1kBZAtz7w5m9M1Wztn"
+      }
+    },
+    {
+      "block": 9833544,
+      "time": "2026-12-30 05:03:00Z",
+      "name": "pqKeys.PqCommitmentBound",
+      "data": {
+        "account": "5FS3tiGfwi2g8YhCHC2cpvJ4YyBWgXX2sjvFRk9e53PYpvaU"
+      }
+    },
+    {
+      "block": 9833545,
+      "time": "2026-12-30 05:03:12Z",
+      "name": "pqKeys.PqKeyRevealed",
+      "data": {
+        "account": "5FS3tiGfwi2g8YhCHC2cpvJ4YyBWgXX2sjvFRk9e53PYpvaU"
+      }
+    },
+    {
+      "block": 9833666,
+      "time": "2026-12-30 05:27:24Z",
+      "name": "pqKeys.PqCommitmentBound",
+      "data": {
+        "account": "5GYLM5xLj3rDmMLCYeagfbZG8Pa7V3jaxFGcPyzYc6YR7iYC"
+      }
+    },
+    {
+      "block": 9833678,
+      "time": "2026-12-30 05:29:48Z",
+      "name": "pqKeys.PqCommitmentBound",
+      "data": {
+        "account": "5GYrTnhReLXCyhj7YZAWFFaDa1tZDUdnX6ZTqghNm4SSVP7K"
+      }
+    },
+    {
+      "block": 9833695,
+      "time": "2026-12-30 05:33:12Z",
+      "name": "pqKeys.PqKeyRevealed",
+      "data": {
+        "account": "5GYrTnhReLXCyhj7YZAWFFaDa1tZDUdnX6ZTqghNm4SSVP7K"
+      }
+    },
+    {
+      "block": 9833777,
+      "time": "2026-12-30 05:49:36Z",
+      "name": "pqKeys.PqCommitmentBound",
+      "data": {
+        "account": "5H7Tdwq3yVtv9NqdMuBmw8wQeoHVSP3VGXHKV3xwULqDt73C"
+      }
+    },
+    {
+      "block": 9833779,
+      "time": "2026-12-30 05:50:00Z",
+      "name": "pqKeys.PqKeyRevealed",
+      "data": {
+        "account": "5H7Tdwq3yVtv9NqdMuBmw8wQeoHVSP3VGXHKV3xwULqDt73C"
+      }
+    },
+    {
+      "block": 9833874,
+      "time": "2026-12-30 06:09:00Z",
+      "name": "pqKeys.PqCommitmentBound",
+      "data": {
+        "account": "5GUkyA37dHnc1rEijDtvBe5yYNCpaNjaHGqB7DY9Kb2KgSj3"
+      }
+    },
+    {
+      "block": 9833875,
+      "time": "2026-12-30 06:09:12Z",
+      "name": "pqKeys.PqKeyRevealed",
+      "data": {
+        "account": "5GUkyA37dHnc1rEijDtvBe5yYNCpaNjaHGqB7DY9Kb2KgSj3"
+      }
+    }
+  ],
+  "tagCommit": "c8bd005c7df37d4144a8d11881c51f6cfd2392d1",
+  "risc0": [
+    {
+      "name": "risc0-binfmt",
+      "version": "3.0.6"
+    },
+    {
+      "name": "risc0-build-kernel",
+      "version": "2.0.1"
+    },
+    {
+      "name": "risc0-circuit-keccak",
+      "version": "4.1.0"
+    },
+    {
+      "name": "risc0-circuit-keccak-sys",
+      "version": "4.1.0"
+    },
+    {
+      "name": "risc0-circuit-recursion",
+      "version": "4.1.0"
+    },
+    {
+      "name": "risc0-circuit-recursion-control-zkrs",
+      "version": "4.1.0"
+    },
+    {
+      "name": "risc0-circuit-recursion-sys",
+      "version": "4.1.0"
+    },
+    {
+      "name": "risc0-circuit-recursion-zkrs",
+      "version": "4.1.0"
+    },
+    {
+      "name": "risc0-circuit-rv32im",
+      "version": "4.1.0"
+    },
+    {
+      "name": "risc0-circuit-rv32im-sys",
+      "version": "4.1.0"
+    },
+    {
+      "name": "risc0-core",
+      "version": "3.0.2"
+    },
+    {
+      "name": "risc0-groth16",
+      "version": "3.0.6"
+    },
+    {
+      "name": "risc0-sys",
+      "version": "1.5.1"
+    },
+    {
+      "name": "risc0-zkos-v1compat",
+      "version": "2.2.3"
+    },
+    {
+      "name": "risc0-zkp",
+      "version": "3.0.6"
+    },
+    {
+      "name": "risc0-zkvm",
+      "version": "3.1.0"
+    },
+    {
+      "name": "risc0-zkvm-platform",
+      "version": "2.2.3"
+    }
+  ],
+  "cacheHits": 7359,
+  "cacheMisses": 0
+}

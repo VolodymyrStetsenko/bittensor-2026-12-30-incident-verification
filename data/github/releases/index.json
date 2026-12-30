@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "repository": "RaoFoundation/subtensor",
+  "note": "Each row records the public URL used to obtain the snapshot and the SHA-256 of the stored file.",
+  "files": [
+    {
+      "path": "github/releases/release-v502.json",
+      "url": "https://api.github.com/repos/RaoFoundation/subtensor/releases/tags/v502",
+      "sha256": "ff3801714b13a7272b80f8dce5d13c92c3665224955d374076cedb2a722ca7f5",
+      "bytes": 8146
+    },
+    {
+      "path": "github/tags/ref-v502.json",
+      "url": "https://api.github.com/repos/RaoFoundation/subtensor/git/ref/tags/v502",
+      "sha256": "6b78d1903422e1ec44b3ec95166c2e5ba9163661bd317e3d7f844f16e175e73f",
+      "bytes": 380
+    },
+    {
+      "path": "github/releases/Cargo.lock.v502",
+      "url": "https://raw.githubusercontent.com/RaoFoundation/subtensor/5bc718c48d93444b17787504affebda7999fd53a/Cargo.lock",
+      "sha256": "91447c1fd14385d350126e3c0d4d9be7071b15bbb3bd5fc07496ece68f9fa9ce",
+      "bytes": 503324
+    },
+    {
+      "path": "github/releases/release-v506.json",
+      "url": "https://api.github.com/repos/RaoFoundation/subtensor/releases/tags/v506",
+      "sha256": "912a1be3c9d273f39e2e9af78fc95ba68c33d97d81374e869f76049e99e73b69",
+      "bytes": 13088
+    },
+    {
+      "path": "github/tags/ref-v506.json",
+      "url": "https://api.github.com/repos/RaoFoundation/subtensor/git/ref/tags/v506",
+      "sha256": "964dece5ce7a5ab215815372804575b72fac35552066d09b2fc0f515a7423c21",
+      "bytes": 380
+    },
+    {
+      "path": "github/releases/Cargo.lock.v506",
+      "url": "https://raw.githubusercontent.com/RaoFoundation/subtensor/536013fa7f00bff3aa254cc818d80d64da4772c9/Cargo.lock",
+      "sha256": "96869a17d62874b7e0e62896429e1d51aaccec77bd14621a351fb22ead4aafd5",
+      "bytes": 504131
+    },
+    {
+      "path": "github/releases/release-v507.json",
+      "url": "https://api.github.com/repos/RaoFoundation/subtensor/releases/tags/v507",
+      "sha256": "443b09e4ea8b17d35d5ed40fe0558548807df37975b5abde19a29572e04a1606",
+      "bytes": 8147
+    },
+    {
+      "path": "github/tags/ref-v507.json",
+      "url": "https://api.github.com/repos/RaoFoundation/subtensor/git/ref/tags/v507",
+      "sha256": "0495e5bab5d1b2da842196d5f0762ab4e515ce21ee138854e9fd62db294a3365",
+      "bytes": 380
+    },
+    {
+      "path": "github/releases/Cargo.lock.v507",
+      "url": "https://raw.githubusercontent.com/RaoFoundation/subtensor/c105acbefb108ef76170fcffeedd01a676ae2b40/Cargo.lock",
+      "sha256": "96869a17d62874b7e0e62896429e1d51aaccec77bd14621a351fb22ead4aafd5",
+      "bytes": 504131
+    },
+    {
+      "path": "github/releases/release-v508.json",
+      "url": "https://api.github.com/repos/RaoFoundation/subtensor/releases/tags/v508",
+      "sha256": "385922963a56121e5c90d8e9b964163ee92fd6d478a3335605a773e91db314d2",
+      "bytes": 12978
+    },
+    {
+      "path": "github/tags/ref-v508.json",
+      "url": "https://api.github.com/repos/RaoFoundation/subtensor/git/ref/tags/v508",
+      "sha256": "a2deeb12049a1020f3b7639234c26c23a2d96f2e5920332dbf9874c99da0f426",
+      "bytes": 380
+    },
+    {
+      "path": "github/releases/Cargo.lock.v508",
+      "url": "https://raw.githubusercontent.com/RaoFoundation/subtensor/2ef149c0960e9e5495af2833b35574cb4e69ee8a/Cargo.lock",
+      "sha256": "67c7a5b496ada72c70a872abc3888853e458162a101be73aed92850e2d90fb8a",
+      "bytes": 500785
+    },
+    {
+      "path": "github/releases/release-v509.json",
+      "url": "https://api.github.com/repos/RaoFoundation/subtensor/releases/tags/v509",
+      "sha256": "57ce5de8da1a7b2cdba2309dd37baa6d0da0f766b17282c0f9b2909f1aae14f2",
+      "bytes": 12548
+    },
+    {
+      "path": "github/tags/ref-v509.json",
+      "url": "https://api.github.com/repos/RaoFoundation/subtensor/git/ref/tags/v509",
+      "sha256": "aeb870c55e937c24f9446f19e869aa576431c2b918d4d38698c1649bdc2c6e01",
+      "bytes": 380
+    },
+    {
+      "path": "github/releases/Cargo.lock.v509",
+      "url": "https://raw.githubusercontent.com/RaoFoundation/subtensor/30a3d5cd5ab804e570d2e0c22b278cb426687f67/Cargo.lock",
+      "sha256": "67c7a5b496ada72c70a872abc3888853e458162a101be73aed92850e2d90fb8a",
+      "bytes": 500785
+    },
+    {
+      "path": "github/releases/release-v600.json",
+      "url": "https://api.github.com/repos/RaoFoundation/subtensor/releases/tags/v600",
+      "sha256": "adad8d8d1a13b864e9a2b30dc180fd877b904571d0119cd290f85514f8880e93",
+      "bytes": 12253
+    },
+    {
+      "path": "github/tags/ref-v600.json",
+      "url": "https://api.github.com/repos/RaoFoundation/subtensor/git/ref/tags/v600",
+      "sha256": "4c19addaafd81046768ff7acba6b08914d106b4eeed410509c799bae5b37a4e7",
+      "bytes": 380
+    },
+    {
+      "path": "github/releases/Cargo.lock.v600",
+      "url": "https://raw.githubusercontent.com/RaoFoundation/subtensor/e51a5410a594c9e9db91ea3cac66c093e0c832ce/Cargo.lock",
+      "sha256": "67c7a5b496ada72c70a872abc3888853e458162a101be73aed92850e2d90fb8a",
+      "bytes": 500785
+    },
+    {
+      "path": "github/releases/release-v601.json",
+      "url": "https://api.github.com/repos/RaoFoundation/subtensor/releases/tags/v601",
+      "sha256": "9a36a752db904505da90007ba40770c5325bc267c6d0583ed5071e1af762cd5a",
+      "bytes": 13059
+    },
+    {
+      "path": "github/tags/ref-v601.json",
+      "url": "https://api.github.com/repos/RaoFoundation/subtensor/git/ref/tags/v601",
+      "sha256": "a99be32f2c388d930fc8f85227421ecdce3fad2df9ff7ed7dc7d7c7ffd9a380e",
+      "bytes": 380
+    },
+    {
+      "path": "github/releases/Cargo.lock.v601",
+      "url": "https://raw.githubusercontent.com/RaoFoundation/subtensor/26b0fa5537fa93668b3292f3f00563fcc9e291f3/Cargo.lock",
+      "sha256": "d4728a45fb13c8612f6c6f66f443e3d11f069da130fe10d0181bd7f8e1a05947",
+      "bytes": 500928
+    },
+    {
+      "path": "github/releases/release-v602.json",
+      "url": "https://api.github.com/repos/RaoFoundation/subtensor/releases/tags/v602",
+      "sha256": "caa9f253c6d99dd31b9868f47cbf4cb025b1f8efeb69cbf147178648840f38e7",
+      "bytes": 14505
+    },
+    {
+      "path": "github/tags/ref-v602.json",
+      "url": "https://api.github.com/repos/RaoFoundation/subtensor/git/ref/tags/v602",
+      "sha256": "8213d820a9722eebfeff367d5e7d8240fd27606dd2b3fe6de53aac71b3a75bea",
+      "bytes": 380
+    },
+    {
+      "path": "github/releases/Cargo.lock.v602",
+      "url": "https://raw.githubusercontent.com/RaoFoundation/subtensor/2b776f21d01eab2c6bab28d8157d764448fa9040/Cargo.lock",
+      "sha256": "d4728a45fb13c8612f6c6f66f443e3d11f069da130fe10d0181bd7f8e1a05947",
+      "bytes": 500928
+    },
+    {
+      "path": "github/releases/release-v603.json",
+      "url": "https://api.github.com/repos/RaoFoundation/subtensor/releases/tags/v603",
+      "sha256": "17b30e84a7d012ec90904299549c987c7b3d7e105f9a20b290d7ff04ac67068c",
+      "bytes": 13339
+    },
+    {
+      "path": "github/tags/ref-v603.json",
+      "url": "https://api.github.com/repos/RaoFoundation/subtensor/git/ref/tags/v603",
+      "sha256": "e246cb35dd5e35323a041e4dbe3e086e1da58cb547dea74ecbeabdcbf8f6fb8d",
+      "bytes": 380
+    },
+    {
+      "path": "github/releases/Cargo.lock.v603",
+      "url": "https://raw.githubusercontent.com/RaoFoundation/subtensor/8f13c4442fd62a29c7f850e1244cc9053104ebb1/Cargo.lock",
+      "sha256": "d4728a45fb13c8612f6c6f66f443e3d11f069da130fe10d0181bd7f8e1a05947",
+      "bytes": 500928
+    },
+    {
+      "path": "github/releases/release-v604.json",
+      "url": "https://api.github.com/repos/RaoFoundation/subtensor/releases/tags/v604",
+      "sha256": "987e1930e01d32ffff35582241ea2f4b4d33a0f096d36b3109726d1a0d131447",
+      "bytes": 9384
+    },
+    {
+      "path": "github/tags/ref-v604.json",
+      "url": "https://api.github.com/repos/RaoFoundation/subtensor/git/ref/tags/v604",
+      "sha256": "8e5877a3d6ce57b757eadc12919e322ab94b415d0242c4ccfbb4f32e532a5c06",
+      "bytes": 380
+    },
+    {
+      "path": "github/releases/Cargo.lock.v604",
+      "url": "https://raw.githubusercontent.com/RaoFoundation/subtensor/c8bd005c7df37d4144a8d11881c51f6cfd2392d1/Cargo.lock",
+      "sha256": "699eb62c5449665fd906d33a911d055fc4e8f7e134663b72436db4b493dcf477",
+      "bytes": 500972
+    }
+  ]
+}

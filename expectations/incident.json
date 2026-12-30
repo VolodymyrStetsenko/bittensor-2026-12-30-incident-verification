@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "note": "Pinned expected values for the 30 December 2026 snapshot. A verifier PASS requires these values. Changing a number here is a reviewable claim change.",
+  "bittensor": {
+    "genesisHash": "0x2f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03",
+    "scanFrom": 9832900,
+    "scanTo": 9833943,
+    "blockCount": 1044,
+    "specVersion": 604,
+    "haltBlock": 9833943,
+    "haltTimeUtc": "2026-12-30 06:22:48Z",
+    "commitmentAlg": "MlDsa65",
+    "commitmentHash": "0x6d02bcd2e91844ba383cf7cead4b44d3d5764f2648b1f4a72354711b1cbbfb72",
+    "proofBytes": 223298,
+    "migrations": [
+      {"block": 9832964, "account": "5G6XXKA1VYNQUYENJYjPvAzpms5p2m1kBZAtz7w5m9M1Wztn", "extrinsicIndex": 6, "extrinsicHash": "0xd225a3b599dc420253b7c2e1adff06102180372e6d306ff1b7fda7db11df9e4c", "proofSha256": "a2655ee72ffd8db17c5dda69875d060eb43e26bf280e56329e720902c3a960cb"},
+      {"block": 9833544, "account": "5FS3tiGfwi2g8YhCHC2cpvJ4YyBWgXX2sjvFRk9e53PYpvaU", "extrinsicIndex": 6, "extrinsicHash": "0x95165d5e096f0cb0bfc1448162667835987911e0d8d65b8b2a49878fd3371aea", "proofSha256": "ed9ba6ca11940c3b920a5cf30f6f6ec6b90fdb8fee0613e0362b9b4a56c6f0e8"},
+      {"block": 9833666, "account": "5GYLM5xLj3rDmMLCYeagfbZG8Pa7V3jaxFGcPyzYc6YR7iYC", "extrinsicIndex": 6, "extrinsicHash": "0xb234726f74cbbefd1229b439bcc2fa589214920f65387c56b5d4cf6c417bc64c", "proofSha256": "87c0e37385249418715c88b4570dd3d21f869f77d59f97aee9001fd12a6c4668"},
+      {"block": 9833678, "account": "5GYrTnhReLXCyhj7YZAWFFaDa1tZDUdnX6ZTqghNm4SSVP7K", "extrinsicIndex": 6, "extrinsicHash": "0xee432c73769305ff16d69c42dbee58c47fe60c654c9279c9e3d8e3fd8cfca1c9", "proofSha256": "cc46e7d24a833599e2c0f5eb1ed1de475c319d33a8777eadeb1817f90639c12d"},
+      {"block": 9833777, "account": "5H7Tdwq3yVtv9NqdMuBmw8wQeoHVSP3VGXHKV3xwULqDt73C", "extrinsicIndex": 6, "extrinsicHash": "0xce0a7624f9f551ac7cb5e87e5176f2be44f6ce10cdc36259d80b4c72ab8411b0", "proofSha256": "abb7fe16f6f435064c78e6fc04b95b44de2c0c60c3840c37a98798ef2a04a8c6"},
+      {"block": 9833874, "account": "5GUkyA37dHnc1rEijDtvBe5yYNCpaNjaHGqB7DY9Kb2KgSj3", "extrinsicIndex": 6, "extrinsicHash": "0x97d0d52771dba1dc43f06a5c96b9b1b10b0a401c62b2c2af94823e540426b459", "proofSha256": "6c8e6c3dd5be1699f0c68f7100c249905c86ede546876e6d784f41ce59bd740f"}
+    ],
+    "destination": "5FyabsKf7VWC6YWM1DqaZCAuBWYRafoDn4GRZmGZcgTx6ZtL",
+    "collector": "5GnZ9yNhFP6jvDbGEmSPpdE7cxwVN1w2N7hAKVATQ8GQgXJJ",
+    "transfersToDestinationRao": "195013593005253",
+    "transfersToCollectorRao": "34142987801790",
+    "combinedBoundOutflowRao": "229156580807043",
+    "destinationFreeRaoAtHalt": "69161295750508",
+    "sixthAccount": "5GYLM5xLj3rDmMLCYeagfbZG8Pa7V3jaxFGcPyzYc6YR7iYC",
+    "sixthStake": {"netuid": 0, "stakeRao": "20370586848301", "unit": "rao", "asset": "root-stake"},
+    "revealedKeyPrefix": "0x40f1ae4082f691d3",
+    "runtimeCodeBlake2b256": "0xd64f4d424435dc3fe6938f9ffaea60394fc3f2aff4640241715c7f7e143dbcaf"
+  },
+  "ethereum": {
+    "chainId": 1,
+    "fromBlock": 26739999,
+    "toBlock": 26742977,
+    "wtao": "0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44",
+    "wtaoDecimals": 9,
+    "seller": "0xbace839997feaa8bdb0e2ca9485d8d4cfbfc913a",
+    "cowSettlement": "0x9008d19f58aabd9ed0d60971565aa8510560ab41",
+    "wtaoReceived": "139204717529182",
+    "wtaoMintedDirect": "129254393540730",
+    "wtaoSold": "139204392346730",
+    "cowTradeCount": 52,
+    "cowEthBoughtWei": "5910264187026003134022",
+    "sellerEthWeiAt0640Block": "7871339319984432504484",
+    "sellerEthBlockAt0640": 26741387,
+    "hopA": "0x1c566608eb90d524abeb06c5dc4f588ec1f38970",
+    "hopB": "0x0cbd98b201692c70594ffafe4bfb2dbc2612fa0b",
+    "hopBlock": 26741535,
+    "hopAWei": "3935669482758800000000",
+    "hopBWei": "3935669496410183563684",
+    "tornadoRecipient": "0x6a067eaed8d0d428b0eeac239c9c111100ea8580",
+    "tornadoWithdrawals": 5,
+    "tornadoNetWei": "498172500000000000000"
+  },
+  "source": {
+    "releaseTag": "v604",
+    "releaseCommit": "c8bd005c7df37d4144a8d11881c51f6cfd2392d1",
+    "risc0Zkvm": "3.1.0",
+    "advisoryFixed": "3.2.0",
+    "advisoryPublishedAt": "2026-12-15T23:06:17Z"
+  },
+  "runtimeDeployment": {
+    "searchLow": 9690000,
+    "specs": [502, 506, 507, 508, 509, 600, 601, 602, 603, 604],
+    "releasesAfterAdvisory": ["v507", "v508", "v509", "v600", "v601", "v602", "v603", "v604"],
+    "firstBlocks": {
+      "502": {"block": 9695241, "hash": "0xa3b1103a83c42fd81ac4aa0b7e1a5489087e75d2395922451cdd2c88e6177740", "timeUtc": "2026-12-10T23:58:24.000Z"},
+      "506": {"block": 9729425, "hash": "0x4b4d6c665d42c3c3f8554c967d1ca0ff1e300a3fb91f7151981a3fad5494e205", "timeUtc": "2026-12-15T17:57:12.000Z"},
+      "507": {"block": 9730747, "hash": "0x3817f9f6f12f77f383e5c8a75ebd9623a2d9a5fadd28c13032fd98df9bca2f6c", "timeUtc": "2026-12-15T22:21:36.000Z"},
+      "508": {"block": 9737440, "hash": "0x39080948f52cbb854299caabaffc3af33fa7f2cf3b17429b77362efc957c30a4", "timeUtc": "2026-12-16T20:40:48.000Z"},
+      "509": {"block": 9750433, "hash": "0xbd9bc2228e256eec5071be3a1dc571fde49c36a173bfb426ed7c6421a68766bc", "timeUtc": "2026-12-18T16:00:48.000Z"},
+      "600": {"block": 9751811, "hash": "0xd5a8e7ee8f1bd61034dd620853264f7f31956a2426a110566839b63b52ebc5e4", "timeUtc": "2026-12-18T20:36:24.000Z"},
+      "601": {"block": 9773892, "hash": "0xf78506bf69c0de7749b59c01dc1a5fde400c9220701cf9ae176bab178b552b89", "timeUtc": "2026-12-21T22:12:36.000Z"},
+      "602": {"block": 9781144, "hash": "0x0c31d458f86debfcea5130b3c81b5b6a863f267d5a4c63c16ae4ec724c8d5ad3", "timeUtc": "2026-12-22T22:23:00.000Z"},
+      "603": {"block": 9816432, "hash": "0xad5320baefa7d6a5c1b2373fcb7a2dcab086eadf5fe5facf6efa276db7c37aca", "timeUtc": "2026-12-27T20:00:36.000Z"},
+      "604": {"block": 9830527, "hash": "0x4cffffae6f65c83f0faa62ef24c1193990b15e43cd321c7e6cc57299b8add4d2", "timeUtc": "2026-12-29T18:59:36.000Z"}
+    }
+  }
+}
